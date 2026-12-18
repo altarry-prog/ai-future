@@ -1,0 +1,64 @@
+# 2027년 이후 전망
+
+> 이 문서의 내용은 **전망(예측)**입니다. 사실이 아니라 각 기관의 판단이므로 인용할 때 "○○ 전망"이라고 밝히세요.
+
+## 1. Gartner 2027 10대 전략 기술 트렌드 (2026.10.20~21 발표)
+
+| 트렌드 | 쉬운 설명 |
+|---|---|
+| 대규모 정량 모델 (LQM) | 숫자 계산·예측 전용 모델. 언어 모델로 숫자를 다루면 '확률적 추측' 때문에 틀릴 위험이 큼 |
+| 음성 추론 모델 | 말로 주고받으며 생각하는 AI |
+| 월드 모델 | 현실을 시뮬레이션하는 AI (Genie 4 등) |
+| AI 컨텍스트 플랫폼 | AI가 조직의 데이터 의미를 이해하도록 정리하는 기반 |
+| AI 코딩 에이전트 하네스 | 코딩 에이전트를 안전하게 돌리는 실행 틀 |
+| AI 에이전트 신원 | 에이전트마다 신원과 권한을 부여·관리 |
+| 자율형 노출 개선 | 보안 취약점을 자동으로 찾아 패치까지 배포 |
+| 소버린 테크 | 국가·기관이 직접 통제하는 기술 기반 |
+| 일회성 애플리케이션 | 필요할 때 AI가 즉석에서 만들고 버리는 앱 |
+| 서비스형 웻웨어 | 생물학적 컴퓨팅 |
+
+- Gartner 전망: 2027년까지 AI용 데이터의 '의미(시맨틱)'를 정리한 기업은 에이전트 AI 정확도를 최대 80% 높이고 비용을 최대 60% 줄일 것
+- Gartner 전망: 2030년까지 전략 예측·운영 모델링 업무의 25%에서 LQM이 LLM을 대체할 것
+
+## 2. Gartner 2027 이후 10대 전략 예측 (2026.9~10 발표)
+
+세 범주: **어디에나 있는 로봇 / 비용 대비 가치 / 알 수 없는 것들**
+
+- 2030년 말까지 100억 개 넘는 자율 에이전트가 공공 서비스에 몰려 부담을 줄 것
+- 2029년까지 AI 도입 조직의 60%가 AI 총비용과 가치를 따지는 전담 조직을 만들 것
+- 기술 책임자가 AI가 어떻게 행동·결정했는지 **증거를 보관하고 입증**하는 역할('증거 관리자')을 맡게 될 것
+- 피지컬 AI(로봇)에 대한 안전 우선 접근 권고
+
+**도서관 관점**: "에이전트가 공공 서비스에 몰린다"는 전망은, 사람이 아닌 AI가 도서관 시스템에 접속해 검색·예약을 하는 시대를 뜻합니다. MCP처럼 정식 통로를 열어 두는 준비가 필요합니다.
+
+## 3. 기업들이 예고한 방향
+
+| 기업 | 예고·방향 |
+|---|---|
+| Anthropic | 프런티어 속도 조절: 안전 연구 속도에 맞춰 능력 향상을 의도적으로 늦추겠다는 입장(Opus 5.5 발표 시) |
+| Google | Genie 4를 Gemini API·AI Studio와 Project Genie로 확대 예정. 로봇 훈련과 결합 |
+| OpenAI | 영상 생성(Sora) 철수 후 대체 계획 미공개. 음성·영상 직접 이해 강화 |
+| 오픈 모델 진영 | 1~3조 매개변수급 공개 모델 경쟁 지속 |
+
+## 4. 주목할 기술 흐름 (종합)
+
+1. **에이전트끼리 일하는 구조**: 여러 AI가 역할을 나눠 협업 (AI 과학자, 감사 플랫폼 사례)
+2. **AI가 화면·음성·현실을 직접 다룸**: 컴퓨터 사용 → 로봇
+3. **측정과 검증의 중요성 증가**: 벤치마크, 워터마크, 행동 기록
+4. **비용 하락과 소형화**: 같은 성능이 몇 달 만에 싸지고, 기기 안에서 도는 모델 증가
+5. **주권과 공공성**: 국가 모델, 공공 데이터 개방, 저작권 정비
+
+## 출처
+
+- Gartner, 2027 전략 예측: https://www.gartner.com/en/articles/strategic-predictions
+- Gartner 인사이트 요약 (2026.10.30): https://www.gartner.com/en/documents/8583173
+- CIO Korea, 가트너 2027 10대 전략 기술 트렌드: https://cio.com/article/4238175/%ea%b0%80%ed%8a%b8%eb%84%88-2027%eb%85%84-10%eb%8c%80-%ec%a0%84%eb%9e%b5-%ea%b8%b0%ec%88%a0-%ed%8a%b8%eb%a0%8c%eb%93%9c-%ea%b3%b5%ea%b0%9cai-%ec%9e%90%ec%9c%a8%ed%99%94-%ec%86%8d.html
+- Network World, 2027 트렌드: https://www.networkworld.com/article/4238030/gartners-top-tech-trends-for-2027-expand-and-constrain-ai-capabilities.html
+- CXOToday, 2027 트렌드: https://cxotoday.com/others/gartner-identifies-the-top-strategic-technology-trends-for-2027/
+- Cyber Daily, 2027 예측: https://www.cyberdaily.au/digital-transformation/14187-things-to-come-agentic-explosions-ai-costs-and-the-rise-of-the-evidence-custodian
+- IT Brief, 2027 예측: https://itbrief.com.au/story/gartner-forecasts-ai-strain-on-services-costs-jobs
+- TechCrunch, Opus 5.5 발표와 속도 조절: https://techcrunch.com/?p=3167580
+
+## 업데이트 기록
+
+- 2026-12-18: 최초 작성

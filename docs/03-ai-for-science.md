@@ -1,0 +1,48 @@
+# AI 과학자: AI가 연구를 스스로 수행하다
+
+OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 가까운 흐름입니다.
+
+## 1. 2026년 Nature 게재 연구
+
+| 시스템 | 개발 | 게재 | 내용 |
+|---|---|---|---|
+| **The AI Scientist** (v2) | Lu et al. (UBC 제프 클룬 연구실 등) | Nature, 2026.3 | 아이디어 → 코드 → 실험 → 그림 → 논문 → 자동 심사까지 연구 전 과정 자동화. 사람이 준 실험 틀 없이 연구 방향만으로 시작. AI가 쓴 논문이 사람 동료심사를 통과한 사례도 보고됨. 현재는 컴퓨터과학 분야만 가능 |
+| **Co-Scientist** | Google (Gottweis et al.) | Nature, 2026.5.19 | Gemini 기반 다중 에이전트. 가설을 만들고 비판하며 토너먼트식으로 발전시킴 |
+| 과학 발견 자동화 다중 에이전트 | Ghareeb et al. | Nature, 2026.5.19 | 가설 생성·실험 설계·데이터 분석을 여러 전문 에이전트가 나눠 맡음 |
+
+- 한계: 아이디어가 덜 다듬어지거나 인용을 잘못 다는 경우가 있음
+- Nature 사설 제목: "AI는 사람 없이 좋은 과학을 할 수 없다" — 두 팀 모두 과학자가 항상 과정에 참여하도록 설계했다고 강조
+
+## 2. 기업 모델의 과학 성과
+
+- Anthropic은 Fable 5.1 출시 때 모델이 만든 과학 결과 3건을 공개했습니다(GPU 최적화, 기존 사진으로 만든 고해상도 금성 지도 등).
+- Google Gemini 3 Deep Think: 수학 논문의 미묘한 논리 오류를 찾아냄(럿거스대 사례), 듀크대 반도체 소재 연구에 활용
+- OpenAI GPT-6 Rosalind Research (2026.10.30): 연구용 모델
+
+## 3. 개방형 움직임
+
+- 하버드 지트닉 연구실 'Open AI Scientists' 학술 이니셔티브 (2026.3.21)
+- 영국 ARIA: "AI 과학자가 정말 지식을 발견할 수 있나"라는 질문을 공개 논의 (2026.6.5)
+
+## 4. 앞으로의 쟁점
+
+- 발견의 병목이 실험실에서 **전문가의 데이터 검증**으로 옮겨 갈 것이라는 전망(JMIR)
+- 누가 저자이고 누가 책임지는가
+- AI가 만든 논문이 쏟아질 때 학술 정보의 신뢰를 어떻게 지킬 것인가 → **도서관의 검증·큐레이션 역할이 커지는 지점**
+
+## 출처
+
+- UBC, AI Scientist (2026.3.27): https://science.ubc.ca/news/2026-03/new-ai-scientist-conducts-its-own-research
+- UBC CS: https://www.cs.ubc.ca/news/2026/03/ai-scientist
+- Vector Institute, AI Scientist 해설: https://vectorinstitute.ai/?p=26786
+- Nature Asia 보도자료 (2026.5.20): https://www.natureasia.com/en/info/press-releases/detail/9330
+- Nature Asia 일본어판(논문 서지): https://www.natureasia.com/ja-jp/nature/pr-highlights/15543
+- EurekAlert, AI 과학자 시대: https://www.eurekalert.org/news-releases/1140758
+- ARIA: https://aria.org.uk/insights/can-an-ai-scientist-really-discover-knowledge
+- Zitnik Lab, Open AI Scientists: https://zitniklab.hms.harvard.edu/2026/03/21/OpenAIScientists
+- JMIR (2026): https://www.jmir.org/2026/1/e114408
+- TechCrunch, Fable 5.1 과학 결과: https://techcrunch.com/2026/09/01/anthropics-new-fable-release-is-cheaper-less-restrictive/
+
+## 업데이트 기록
+
+- 2026-12-18: 최초 작성

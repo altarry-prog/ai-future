@@ -1,0 +1,53 @@
+# AI 규제·제도 일정표
+
+## 한국
+
+| 날짜 | 내용 | 상태 |
+|---|---|---|
+| 2024.12.26 | 「인공지능 기본법」 제정 | 완료 |
+| 2026.1.22 | AI 기본법 시행 | 시행 중 |
+| 2026.2.26 | 문체부 생성형 AI 공정이용 안내서 | 발간 |
+| 2026.12 | '온AI' 47개 중앙부처 도입 목표 | 진행 중 |
+| 추진 중 | 저작권 등록 시 AI 사용 여부·범위 명시 (시행령·시행규칙 개정) | 예정 |
+
+## 유럽연합 (EU AI법)
+
+2026년 'AI 옴니버스(디지털 옴니버스)'로 일부 일정이 미뤄졌습니다. **연기된 것은 고위험 AI 의무이고, 투명성 의무 대부분은 그대로**입니다.
+
+| 날짜 | 적용 내용 |
+|---|---|
+| 2024.8 | AI법 발효 |
+| 2025.2 | 금지 행위, AI 리터러시 의무 적용 |
+| 2025.8.2 | 범용 AI(GPAI) 모델 제공자 의무, 거버넌스, 벌칙 적용 |
+| 2026.8.2 | 투명성 의무(AI 생성 콘텐츠 표시 등) 적용. EU AI Office의 범용 AI 집행 권한 가동 |
+| 2026.12.2 | 2026.8.2 이전 출시된 합성 콘텐츠 생성 시스템의 표시 의무(제50조 2항) 기한 |
+| **2027.12.2** | 독립형 고위험 AI(부속서 III: 채용, 신용평가, 교육, 공공서비스 접근 등) 의무 적용 (원래 2026.8.2) |
+| **2028.8.2** | 제품에 들어간 고위험 AI(부속서 I: 의료기기, 기계 등) 의무 적용 |
+
+- 옴니버스로 **사람의 모습을 무단으로 쓴 AI 이미지 금지** 조항이 추가됐습니다.
+- 연기 이유는 표준과 감독 기관 준비 부족이며, 요건을 포기한 것은 아닙니다.
+
+## 미국
+
+- 2026.2: NIST 'AI 에이전트 표준 이니셔티브' 시작
+- 2026: 일정 수준 이상 프런티어 모델은 출시 전 정부에 한 달간 사전 시험 기회를 주도록 하는 행정명령 (Fast Company 보도)
+- 2026.6.12~30: 상무부 수출통제로 Anthropic Fable 5·Mythos 5 제공 일시 중단, 7월 1일 재개
+
+## 공공도서관 실무 체크
+
+- 교육·공공서비스 접근은 EU 기준으로 고위험 영역에 속합니다. 국내 법은 다르지만, 이용자 대상 AI 서비스를 만들 때 **설명 가능성·사람 감독·기록 보관**을 미리 갖추면 안전합니다.
+- AI가 만든 홍보물·영상에는 AI 생성 사실을 표시하는 습관을 들이세요.
+
+## 출처
+
+- TechTarget, EU AI법 일정: https://www.techtarget.com/searchenterpriseai/news/366646620/EU-AI-Act-compliance-deadline-is-here-What-to-watch
+- Future of Privacy Forum, 옴니버스 일정: https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus
+- FPF 일정표 PDF: https://fpf.org/wp-content/uploads/2026/07/FPF-EU-AI-Act-Timeline-2026-R2.pdf
+- SecurityBrief, 금지 조항 추가: https://securitybrief.co.uk/story/eu-ai-act-delays-some-rules-but-others-take-effect
+- National Law Review: https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force
+- Fast Company, 행정명령 언급: https://www.fastcompany.com/91556393/anthropic-mythos-developer-version
+- Anthropic, 접근 재개 공지: https://www.anthropic.com/news/fable-mythos-access
+
+## 업데이트 기록
+
+- 2026-12-18: 최초 작성

@@ -3,7 +3,7 @@
 앞으로 나올 AI 기술, 기관 전망, 규제 일정, AI 과학 연구를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-future/
-- **마지막 갱신**: 2026-12-22
+- **마지막 갱신**: 2026-12-23
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
@@ -11,13 +11,15 @@
 
 <!-- LATEST:START -->
 - **2026-12-22** [로드맵] [대통령 직속 3개 위원회, 반도체·AI 데이터센터·피지컬 AI 공동 정책 논의](https://www.ddaily.co.kr/page/view/2026122213024266776)
+- **2026-12-22** [규제·법] [백악관 AI 태스크포스, 기존 연방법으로 AI 피해에 대응하라는 메모 공개](https://casrai.org/news/white-house-si-force-memo-existing-laws-cover-ai-harms-2026)
 - **2026-12-21** [규제·법] [미국 의회, AI 칩 수출통제 강화 법안 통과 — 대통령 서명 남아](https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html)
+- **2026-12-21** [규제·법] [EU 집행위, 엔비디아의 허깅페이스 인수 심사 맡기로](https://www.aiaffairs.com/government/eu-review-nvidia-hugging-face-acquisition/)
+- **2026-12-21** [로드맵] [과기정통부, 피지컬 AI 데이터 기본 가이드라인 초안 공개](https://news.mtn.co.kr/article/2026122110462556578)
+- **2026-12-19** [AI과학] [OpenAI, 버치–스위너턴다이어 추측의 계수 부분을 증명했다고 주장 — 검증 전](https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture/)
 - **2026-12-18** [규제·법] [과기정통부, AI기본법 개선안 공청회 — 고영향 AI '운용자' 신설 추진](https://www.etnews.com/20261218000264)
-- **2026-12-18** [전망] [[전망] 스탠퍼드 HAI 전문가들의 2027년 AI 예측 8가지](https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts)
+- **2026-12-18** [전망] [(전망) 스탠퍼드 HAI 전문가들의 2027년 AI 예측 8가지](https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts)
 - **2026-12-18** [로드맵] [Anthropic, 다음 Opus부터 LLM 사전학습 연구 지원 차단 예고](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 - **2026-12-18** [AI과학] [Google, 수학 증명 탐색 시스템 Cogentic의 새 결과 공개](https://research.google/blog/mathematical-proof-discovery-with-gemini/)
-- **2026-12-18** [AI과학] [OpenAI, AI가 맡은 연구에서 사람의 감독 수준 측정](https://openai.com/index/human-oversight-of-ai-research/)
-- **2026-12-17** [AI과학] [Anthropic, 생물학 가설 공개 목록 'Claude Conjectures' 시작 — 검증에 최대 1억 달러](https://www.anthropic.com/conjectures)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

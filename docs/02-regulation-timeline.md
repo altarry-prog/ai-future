@@ -29,6 +29,8 @@
 
 - 옴니버스로 **사람의 모습을 무단으로 쓴 AI 이미지 금지** 조항이 추가됐습니다.
 - 연기 이유는 표준과 감독 기관 준비 부족이며, 요건을 포기한 것은 아닙니다.
+- 2026.12.17: EU AI 과학 패널이 AI 연구 자동화·재귀적 자기 개선에 대한 의견 채택. 제한을 위한 국제 합의 권고(집행위 공식 입장 아님)
+- 2026.12.21: 집행위가 엔비디아의 허깅페이스 인수를 EU 차원에서 심사하기로 함(정식 신고 전)
 
 ## 미국
 
@@ -36,6 +38,7 @@
 - 2026: 일정 수준 이상 프런티어 모델은 출시 전 정부에 한 달간 사전 시험 기회를 주도록 하는 행정명령 (Fast Company 보도)
 - 2026.6.12~30: 상무부 수출통제로 Anthropic Fable 5·Mythos 5 제공 일시 중단, 7월 1일 재개
 - 2026.12.20~21: AI 칩·반도체 장비 수출통제 강화 법안이 상원(만장일치)과 하원(331대 0)을 통과. 대통령 서명은 남아 있음(12.21 보도 기준)
+- 2026.12.22: 백악관 Super Intelligence Force 메모 공개. 기존 연방법을 AI 피해에 적극 집행하고 규정 정비 필요성을 검토하도록 함
 
 ## 공공도서관 실무 체크
 
@@ -55,8 +58,12 @@
 - IT비즈뉴스, AI기본법 공청회 (2026.12.19): https://www.itbiznews.com/news/articleView.html?idxno=235369
 - Yahoo Finance, 칩 수출통제 하원 통과 (2026.12.21): https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html
 - TechCrunch, 칩 수출통제 상원 통과 (2026.12.20): https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+- CASRAI, 백악관 AI 태스크포스, 기존 연방법으로 AI 피해에 대응하라는 메모 공개 (2026.12.22): https://casrai.org/news/white-house-si-force-memo-existing-laws-cover-ai-harms-2026
+- AI Affairs, EU 집행위, 엔비디아의 허깅페이스 인수 심사 맡기로 (2026.12.21): https://www.aiaffairs.com/government/eu-review-nvidia-hugging-face-acquisition/
+- 유럽연합 집행위원회, EU AI 과학 패널, AI 연구 자동화와 '재귀적 자기 개선' 위험 경고 (2026.12.17): https://digital-strategy.ec.europa.eu/de/node/17900
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: AI기본법 개선안 공청회, 미국 칩 수출통제 법안 추가
+- 2026-12-23: 백악관 메모, EU 과학 패널 의견, 허깅페이스 인수 심사 추가

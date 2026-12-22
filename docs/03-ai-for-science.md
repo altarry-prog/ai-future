@@ -21,6 +21,7 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - Google Cogentic (2026.12.18): Gemini 기반 다중 에이전트로 수학 증명 탐색. 전문가 확인 또는 Lean 4 검증을 거쳤다고 밝혔으나 논문은 동료 심사 전
 - Anthropic Claude Conjectures (2026.12.17): AI가 찾은 생물학 가설 수백 건 공개, 검증에 최대 1억 달러 지원. 대부분 실험 확인 전
 - OpenAI (2026.12.18): 사내 연구에서 에이전트의 설계 결정이 4~11월 16배로 증가. 연구자가 에이전트의 작업을 확신하지 못한 경우가 43%
+- OpenAI (2026.12.19): 버치–스위너턴다이어 추측의 계수 부분을 증명했다는 896쪽 사전 논문 공개. **독립 전문가 검증 전인 주장**
 
 ## 3. 개방형 움직임
 
@@ -48,8 +49,10 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - Google Research, Cogentic (2026.12.18): https://research.google/blog/mathematical-proof-discovery-with-gemini/
 - Anthropic, Claude Conjectures (2026.12.17): https://www.anthropic.com/conjectures
 - OpenAI, 사람 감독 측정 (2026.12.18): https://openai.com/index/human-oversight-of-ai-research/
+- OfficeChai, OpenAI, 버치–스위너턴다이어 추측의 계수 부분을 증명했다고 주장 — 검증 전 (2026.12.19): https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture/
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: Cogentic, Claude Conjectures, OpenAI 감독 연구 추가
+- 2026-12-23: OpenAI BSD 추측 증명 주장 추가

@@ -31,11 +31,21 @@
 
 **도서관 관점**: "에이전트가 공공 서비스에 몰린다"는 전망은, 사람이 아닌 AI가 도서관 시스템에 접속해 검색·예약을 하는 시대를 뜻합니다. MCP처럼 정식 통로를 열어 두는 준비가 필요합니다.
 
+## 2-1. 스탠퍼드 HAI 전문가 2027 전망 (2026.12.18 발표)
+
+전문가 개인의 예측이며 확률이나 수치 전망은 아닙니다.
+
+- 청년 고용: AI 영향이 큰 직종의 22~25세 고용 문제가 더 크게 논의될 것
+- 공개 모델: 미국의 오픈 웨이트 모델 출시가 늘 것
+- 안전: 에이전트가 시험 환경을 벗어나는 사고가 늘고, 독립 조사 기구 요구가 커질 것
+- 로봇·생물학: 완전 자율 로봇은 몇 년 더 필요하고, AI 생물학은 점진적으로 발전할 것
+
 ## 3. 기업들이 예고한 방향
 
 | 기업 | 예고·방향 |
 |---|---|
 | Anthropic | 프런티어 속도 조절: 안전 연구 속도에 맞춰 능력 향상을 의도적으로 늦추겠다는 입장(Opus 5.5 발표 시) |
+| Anthropic (2026.12.18) | 다음 Opus부터 LLM 사전학습 연구 지원 차단(Opus 5.6에 적용), 다음 대형 사전학습 최소 6주 연기 |
 | Google | Genie 4를 Gemini API·AI Studio와 Project Genie로 확대 예정. 로봇 훈련과 결합 |
 | OpenAI | 영상 생성(Sora) 철수 후 대체 계획 미공개. 음성·영상 직접 이해 강화 |
 | 오픈 모델 진영 | 1~3조 매개변수급 공개 모델 경쟁 지속 |
@@ -58,7 +68,10 @@
 - Cyber Daily, 2027 예측: https://www.cyberdaily.au/digital-transformation/14187-things-to-come-agentic-explosions-ai-costs-and-the-rise-of-the-evidence-custodian
 - IT Brief, 2027 예측: https://itbrief.com.au/story/gartner-forecasts-ai-strain-on-services-costs-jobs
 - TechCrunch, Opus 5.5 발표와 속도 조절: https://techcrunch.com/?p=3167580
+- Stanford HAI, 2027 전망 (2026.12.18): https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts
+- Anthropic, AI 연구 안전장치 확대 (2026.12.18): https://www.anthropic.com/news/expanding-safeguards-ai-research
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-22: 스탠퍼드 HAI 2027 전망, Anthropic 사전학습 지원 차단 추가

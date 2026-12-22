@@ -18,6 +18,9 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - Anthropic은 Fable 5.1 출시 때 모델이 만든 과학 결과 3건을 공개했습니다(GPU 최적화, 기존 사진으로 만든 고해상도 금성 지도 등).
 - Google Gemini 3 Deep Think: 수학 논문의 미묘한 논리 오류를 찾아냄(럿거스대 사례), 듀크대 반도체 소재 연구에 활용
 - OpenAI GPT-6 Rosalind Research (2026.10.30): 연구용 모델
+- Google Cogentic (2026.12.18): Gemini 기반 다중 에이전트로 수학 증명 탐색. 전문가 확인 또는 Lean 4 검증을 거쳤다고 밝혔으나 논문은 동료 심사 전
+- Anthropic Claude Conjectures (2026.12.17): AI가 찾은 생물학 가설 수백 건 공개, 검증에 최대 1억 달러 지원. 대부분 실험 확인 전
+- OpenAI (2026.12.18): 사내 연구에서 에이전트의 설계 결정이 4~11월 16배로 증가. 연구자가 에이전트의 작업을 확신하지 못한 경우가 43%
 
 ## 3. 개방형 움직임
 
@@ -42,7 +45,11 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - Zitnik Lab, Open AI Scientists: https://zitniklab.hms.harvard.edu/2026/03/21/OpenAIScientists
 - JMIR (2026): https://www.jmir.org/2026/1/e114408
 - TechCrunch, Fable 5.1 과학 결과: https://techcrunch.com/2026/09/01/anthropics-new-fable-release-is-cheaper-less-restrictive/
+- Google Research, Cogentic (2026.12.18): https://research.google/blog/mathematical-proof-discovery-with-gemini/
+- Anthropic, Claude Conjectures (2026.12.17): https://www.anthropic.com/conjectures
+- OpenAI, 사람 감독 측정 (2026.12.18): https://openai.com/index/human-oversight-of-ai-research/
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-22: Cogentic, Claude Conjectures, OpenAI 감독 연구 추가

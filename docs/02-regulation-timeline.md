@@ -8,6 +8,9 @@
 | 2026.1.22 | AI 기본법 시행 | 시행 중 |
 | 2026.2.26 | 문체부 생성형 AI 공정이용 안내서 | 발간 |
 | 2026.12 | '온AI' 47개 중앙부처 도입 목표 | 진행 중 |
+| 2026.12.18 | AI기본법 제도개선 방안 공청회: 고영향 AI '운용자' 신설, 중대 안전사고 보고 의무 등 | 개선안 공개 |
+| 2027.1월 말 | AI기본법 규제 유예 종료 예정 (연장 여부 미정) | 예정 |
+| 2027 상반기 | AI기본법 추가 공청회와 개정 추진 | 예정 |
 | 추진 중 | 저작권 등록 시 AI 사용 여부·범위 명시 (시행령·시행규칙 개정) | 예정 |
 
 ## 유럽연합 (EU AI법)
@@ -32,6 +35,7 @@
 - 2026.2: NIST 'AI 에이전트 표준 이니셔티브' 시작
 - 2026: 일정 수준 이상 프런티어 모델은 출시 전 정부에 한 달간 사전 시험 기회를 주도록 하는 행정명령 (Fast Company 보도)
 - 2026.6.12~30: 상무부 수출통제로 Anthropic Fable 5·Mythos 5 제공 일시 중단, 7월 1일 재개
+- 2026.12.20~21: AI 칩·반도체 장비 수출통제 강화 법안이 상원(만장일치)과 하원(331대 0)을 통과. 대통령 서명은 남아 있음(12.21 보도 기준)
 
 ## 공공도서관 실무 체크
 
@@ -47,7 +51,12 @@
 - National Law Review: https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force
 - Fast Company, 행정명령 언급: https://www.fastcompany.com/91556393/anthropic-mythos-developer-version
 - Anthropic, 접근 재개 공지: https://www.anthropic.com/news/fable-mythos-access
+- 전자신문, AI기본법 공청회 (2026.12.18): https://www.etnews.com/20261218000264
+- IT비즈뉴스, AI기본법 공청회 (2026.12.19): https://www.itbiznews.com/news/articleView.html?idxno=235369
+- Yahoo Finance, 칩 수출통제 하원 통과 (2026.12.21): https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html
+- TechCrunch, 칩 수출통제 상원 통과 (2026.12.20): https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-22: AI기본법 개선안 공청회, 미국 칩 수출통제 법안 추가

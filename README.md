@@ -3,23 +3,23 @@
 앞으로 나올 AI 기술, 기관 전망, 규제 일정, AI 과학 연구를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-future/
-- **마지막 갱신**: 2026-12-23
+- **마지막 갱신**: 2026-12-24
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-23** [전망] [(전망) 주요 기업 보안 책임자들, 암호 교체에 6개월도 없을 가능성에 대비 — Axios 보도](https://thenextweb.com/news/encryption-deadline-six-months-ai-security-leaders-axios)
 - **2026-12-23** [AI과학] [과기정통부, 연구용 AI 플랫폼 '과학 AI-Lab' 핵심 기능 구현 — 2027년 상반기 정식 서비스 목표](https://www.dailian.co.kr/news/view/1731140/%EA%B3%BC%EA%B8%B0%EC%A0%95%ED%86%B5%EB%B6%80-%E2%80%98%EA%B3%BC%ED%95%99-AI-Lab%E2%80%99-%ED%95%B5%EC%8B%AC-2026)
 - **2026-12-22** [로드맵] [대통령 직속 3개 위원회, 반도체·AI 데이터센터·피지컬 AI 공동 정책 논의](https://www.ddaily.co.kr/page/view/2026122213024266776)
 - **2026-12-22** [규제·법] [백악관 AI 태스크포스, 기존 연방법으로 AI 피해에 대응하라는 메모 공개](https://casrai.org/news/white-house-si-force-memo-existing-laws-cover-ai-harms-2026)
 - **2026-12-22** [AI과학] [OpenAI, 추론이 들어가는 모든 연구 작업에 안전성 입증 문서 의무화](https://openai.com/index/openai-safety-cases-update/)
 - **2026-12-22** [AI과학] [Mistral, 과학 연구팀 'Mistral Discovery' 출범 — CERN과 물리 모델 협력](https://mlq.ai/news/mistral-launches-discovery-science-team-with-cern-asml-and-samsung/)
+- **2026-12-21** [규제·법] [뉴욕주, AI 생성물 출처 표시법과 학습 데이터 공개법 확정](https://www.transparencycoalition.ai/news/new-york-gov-hochul-enacts-major-ai-transparency-and-disclosure-laws)
 - **2026-12-21** [규제·법] [미국 의회, AI 칩 수출통제 강화 법안 통과 — 대통령 서명 남아](https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html)
 - **2026-12-21** [규제·법] [EU 집행위, 엔비디아의 허깅페이스 인수 심사 맡기로](https://www.aiaffairs.com/government/eu-review-nvidia-hugging-face-acquisition/)
 - **2026-12-21** [로드맵] [과기정통부, 피지컬 AI 데이터 기본 가이드라인 초안 공개](https://news.mtn.co.kr/article/2026122110462556578)
-- **2026-12-21** [AI과학] [Anthropic, 사내 AI 연구의 약 51%가 자동화 4단계에 도달했다고 발표](https://officechai.com/ai/median-anthropic-researcher-now-spends-23k-on-ai-agents-per-day-90th-percentile-spends-252k/)
-- **2026-12-19** [AI과학] [OpenAI, 버치–스위너턴다이어 추측의 계수 부분을 증명했다고 주장 — 검증 전](https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

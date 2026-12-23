@@ -22,11 +22,15 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - Anthropic Claude Conjectures (2026.12.17): AI가 찾은 생물학 가설 수백 건 공개, 검증에 최대 1억 달러 지원. 대부분 실험 확인 전
 - OpenAI (2026.12.18): 사내 연구에서 에이전트의 설계 결정이 4~11월 16배로 증가. 연구자가 에이전트의 작업을 확신하지 못한 경우가 43%
 - OpenAI (2026.12.19): 버치–스위너턴다이어 추측의 계수 부분을 증명했다는 896쪽 사전 논문 공개. **독립 전문가 검증 전인 주장**
+- Anthropic (2026.12.21): 사내 AI 연구의 약 51%가 자동화 4단계에 도달(2월 1% 미만). 사람 평가로 검증하지 않은 예비 수치
+- OpenAI (2026.12.22): 추론이 들어가는 모든 연구 작업에 승인된 안전성 입증 문서를 요구. 9~11월 모델 출력 중단이 적어도 41번
+- Mistral Discovery (2026.12.22): 과학 연구 전담팀 출범, CERN과 물리 모델 학습 의향서
 
 ## 3. 개방형 움직임
 
 - 하버드 지트닉 연구실 'Open AI Scientists' 학술 이니셔티브 (2026.3.21)
 - 영국 ARIA: "AI 과학자가 정말 지식을 발견할 수 있나"라는 질문을 공개 논의 (2026.6.5)
+- 과기정통부 '과학 AI-Lab' (2026.12.23): 가설 설정부터 논문 초안까지 돕는 연구용 AI 플랫폼. 2027년 상반기 정식 서비스 목표
 
 ## 4. 앞으로의 쟁점
 
@@ -50,9 +54,13 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - Anthropic, Claude Conjectures (2026.12.17): https://www.anthropic.com/conjectures
 - OpenAI, 사람 감독 측정 (2026.12.18): https://openai.com/index/human-oversight-of-ai-research/
 - OfficeChai, OpenAI, 버치–스위너턴다이어 추측의 계수 부분을 증명했다고 주장 — 검증 전 (2026.12.19): https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture/
+- OfficeChai, Anthropic, 사내 AI 연구의 약 51%가 자동화 4단계에 도달했다고 발표 (2026.12.21): https://officechai.com/ai/median-anthropic-researcher-now-spends-23k-on-ai-agents-per-day-90th-percentile-spends-252k/
+- OpenAI, OpenAI, 추론이 들어가는 모든 연구 작업에 안전성 입증 문서 의무화 (2026.12.22): https://openai.com/index/openai-safety-cases-update/
+- MLQ.ai, Mistral, 과학 연구팀 'Mistral Discovery' 출범 — CERN과 물리 모델 협력 (2026.12.22): https://mlq.ai/news/mistral-launches-discovery-science-team-with-cern-asml-and-samsung/
+- 데일리안, 과기정통부, 연구용 AI 플랫폼 '과학 AI-Lab' 핵심 기능 구현 — 2027년 상반기 정식 서비스 목표 (2026.12.23): https://www.dailian.co.kr/news/view/1731140/%EA%B3%BC%EA%B8%B0%EC%A0%95%ED%86%B5%EB%B6%80-%E2%80%98%EA%B3%BC%ED%95%99-AI-Lab%E2%80%99-%ED%95%B5%EC%8B%AC-2026
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: Cogentic, Claude Conjectures, OpenAI 감독 연구 추가
-- 2026-12-23: OpenAI BSD 추측 증명 주장 추가
+- 2026-12-23: OpenAI BSD 추측 증명 주장 추가 / 오후: Anthropic 연구 자동화 수치, OpenAI 안전성 입증 문서, Mistral Discovery, 과학 AI-Lab 추가

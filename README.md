@@ -10,16 +10,16 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-23** [AI과학] [과기정통부, 연구용 AI 플랫폼 '과학 AI-Lab' 핵심 기능 구현 — 2027년 상반기 정식 서비스 목표](https://www.dailian.co.kr/news/view/1731140/%EA%B3%BC%EA%B8%B0%EC%A0%95%ED%86%B5%EB%B6%80-%E2%80%98%EA%B3%BC%ED%95%99-AI-Lab%E2%80%99-%ED%95%B5%EC%8B%AC-2026)
 - **2026-12-22** [로드맵] [대통령 직속 3개 위원회, 반도체·AI 데이터센터·피지컬 AI 공동 정책 논의](https://www.ddaily.co.kr/page/view/2026122213024266776)
 - **2026-12-22** [규제·법] [백악관 AI 태스크포스, 기존 연방법으로 AI 피해에 대응하라는 메모 공개](https://casrai.org/news/white-house-si-force-memo-existing-laws-cover-ai-harms-2026)
+- **2026-12-22** [AI과학] [OpenAI, 추론이 들어가는 모든 연구 작업에 안전성 입증 문서 의무화](https://openai.com/index/openai-safety-cases-update/)
+- **2026-12-22** [AI과학] [Mistral, 과학 연구팀 'Mistral Discovery' 출범 — CERN과 물리 모델 협력](https://mlq.ai/news/mistral-launches-discovery-science-team-with-cern-asml-and-samsung/)
 - **2026-12-21** [규제·법] [미국 의회, AI 칩 수출통제 강화 법안 통과 — 대통령 서명 남아](https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html)
 - **2026-12-21** [규제·법] [EU 집행위, 엔비디아의 허깅페이스 인수 심사 맡기로](https://www.aiaffairs.com/government/eu-review-nvidia-hugging-face-acquisition/)
 - **2026-12-21** [로드맵] [과기정통부, 피지컬 AI 데이터 기본 가이드라인 초안 공개](https://news.mtn.co.kr/article/2026122110462556578)
+- **2026-12-21** [AI과학] [Anthropic, 사내 AI 연구의 약 51%가 자동화 4단계에 도달했다고 발표](https://officechai.com/ai/median-anthropic-researcher-now-spends-23k-on-ai-agents-per-day-90th-percentile-spends-252k/)
 - **2026-12-19** [AI과학] [OpenAI, 버치–스위너턴다이어 추측의 계수 부분을 증명했다고 주장 — 검증 전](https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture/)
-- **2026-12-18** [규제·법] [과기정통부, AI기본법 개선안 공청회 — 고영향 AI '운용자' 신설 추진](https://www.etnews.com/20261218000264)
-- **2026-12-18** [전망] [(전망) 스탠퍼드 HAI 전문가들의 2027년 AI 예측 8가지](https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts)
-- **2026-12-18** [로드맵] [Anthropic, 다음 Opus부터 LLM 사전학습 연구 지원 차단 예고](https://www.anthropic.com/news/expanding-safeguards-ai-research)
-- **2026-12-18** [AI과학] [Google, 수학 증명 탐색 시스템 Cogentic의 새 결과 공개](https://research.google/blog/mathematical-proof-discovery-with-gemini/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

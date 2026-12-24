@@ -50,6 +50,8 @@
 | OpenAI | 영상 생성(Sora) 철수 후 대체 계획 미공개. 음성·영상 직접 이해 강화 |
 | 오픈 모델 진영 | 1~3조 매개변수급 공개 모델 경쟁 지속 |
 
+- [전망] IBM Think (2026.12.21): 전문가 20여 명의 2027년 예측 23가지. 업무용 에이전트 활용 확대 등을 다루며, 개인 의견 모음입니다.
+
 ## 4. 주목할 기술 흐름 (종합)
 
 1. **에이전트끼리 일하는 구조**: 여러 AI가 역할을 나눠 협업 (AI 과학자, 감사 플랫폼 사례)
@@ -70,8 +72,10 @@
 - TechCrunch, Opus 5.5 발표와 속도 조절: https://techcrunch.com/?p=3167580
 - Stanford HAI, 2027 전망 (2026.12.18): https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts
 - Anthropic, AI 연구 안전장치 확대 (2026.12.18): https://www.anthropic.com/news/expanding-safeguards-ai-research
+- IBM Think, IBM, 전문가 20여 명의 2027년 AI 예측 23가지 정리 (2026.12.21): https://www.ibm.com/think/news/ai-tech-trends-predictions-2027
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: 스탠퍼드 HAI 2027 전망, Anthropic 사전학습 지원 차단 추가
+- 2026-12-25: IBM 2027 전망 추가

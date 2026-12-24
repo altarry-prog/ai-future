@@ -40,6 +40,8 @@
 - 2026.12.20~21: AI 칩·반도체 장비 수출통제 강화 법안이 상원(만장일치)과 하원(331대 0)을 통과. 대통령 서명은 남아 있음(12.21 보도 기준)
 - 2026.12.21: 뉴욕주, AI 생성물 출처 표시법과 생성형 AI 학습 데이터 공개법 서명 발표(시행 시점은 원문 확인 필요)
 - 2026.12.22: 백악관 Super Intelligence Force 메모 공개. 기존 연방법을 AI 피해에 적극 집행하고 규정 정비 필요성을 검토하도록 함
+- 2026.12.23: 샘 올트먼 OpenAI 대표가 최첨단 AI의 능력 한도를 정하는 연방기관 신설을 제안(개인 제안, 법안 아님)
+- 2026.12.24: 트럼프 대통령이 칩 수출통제 강화법에 서명하겠다고 밝힌 것으로 보도(서명 전)
 
 ## 그 밖의 나라
 
@@ -68,6 +70,8 @@
 - 유럽연합 집행위원회, EU AI 과학 패널, AI 연구 자동화와 '재귀적 자기 개선' 위험 경고 (2026.12.17): https://digital-strategy.ec.europa.eu/de/node/17900
 - Transparency Coalition, 뉴욕주 AI 투명성법 (2026.12.21): https://www.transparencycoalition.ai/news/new-york-gov-hochul-enacts-major-ai-transparency-and-disclosure-laws
 - Latin Times, 브라질 하원, AI 규제 법안 표결을 2027년 2월로 연기 (2026.12.22): https://www.latintimes.com/brazil-ai-bill-vote-delayed-february-2027-603248
+- TechCrunch, 샘 올트먼, 최첨단 AI의 능력 한도를 정하는 미국 연방기관 신설 제안 (2026.12.23): https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+- Kantan.News (NBC 인터뷰 인용), 트럼프 대통령, AI 칩 수출통제 강화법에 서명하겠다고 밝혀 — 아직 서명 전 (2026.12.24): https://kantan.news/news/trump-announces-he-will-sign-comprehensive-chip-export-restriction-law-targeting-china
 
 ## 업데이트 기록
 
@@ -75,3 +79,4 @@
 - 2026-12-22: AI기본법 개선안 공청회, 미국 칩 수출통제 법안 추가
 - 2026-12-23: 백악관 메모, EU 과학 패널 의견, 허깅페이스 인수 심사 추가
 - 2026-12-24: 뉴욕주 AI 투명성법 2건 추가 / 오후: 브라질 AI 법안 표결 연기 추가
+- 2026-12-25: 연방 AI 기관 제안, 칩 수출통제법 서명 의사 추가

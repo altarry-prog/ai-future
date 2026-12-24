@@ -25,6 +25,7 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - Anthropic (2026.12.21): 사내 AI 연구의 약 51%가 자동화 4단계에 도달(2월 1% 미만). 사람 평가로 검증하지 않은 예비 수치
 - OpenAI (2026.12.22): 추론이 들어가는 모든 연구 작업에 승인된 안전성 입증 문서를 요구. 9~11월 모델 출력 중단이 적어도 41번
 - Mistral Discovery (2026.12.22): 과학 연구 전담팀 출범, CERN과 물리 모델 학습 의향서
+- Anthropic·데이비드 조던 (2026.12.23): Claude로 양자위상수학 주요 정리 385개를 Lean으로 형식화, 약 7,700만 줄. **수학자의 심사를 거치지 않은 상태**
 
 ## 3. 개방형 움직임
 
@@ -58,9 +59,11 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - OpenAI, OpenAI, 추론이 들어가는 모든 연구 작업에 안전성 입증 문서 의무화 (2026.12.22): https://openai.com/index/openai-safety-cases-update/
 - MLQ.ai, Mistral, 과학 연구팀 'Mistral Discovery' 출범 — CERN과 물리 모델 협력 (2026.12.22): https://mlq.ai/news/mistral-launches-discovery-science-team-with-cern-asml-and-samsung/
 - 데일리안, 과기정통부, 연구용 AI 플랫폼 '과학 AI-Lab' 핵심 기능 구현 — 2027년 상반기 정식 서비스 목표 (2026.12.23): https://www.dailian.co.kr/news/view/1731140/%EA%B3%BC%EA%B8%B0%EC%A0%95%ED%86%B5%EB%B6%80-%E2%80%98%EA%B3%BC%ED%95%99-AI-Lab%E2%80%99-%ED%95%B5%EC%8B%AC-2026
+- MLQ.ai, Anthropic과 수학자, Claude로 쓴 양자위상수학 증명 자료집 공개 — 약 7,700만 줄 (2026.12.23): https://mlq.ai/news/claude-agents-write-77-million-lines-of-lean-to-formalize-quantum-topology/
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: Cogentic, Claude Conjectures, OpenAI 감독 연구 추가
 - 2026-12-23: OpenAI BSD 추측 증명 주장 추가 / 오후: Anthropic 연구 자동화 수치, OpenAI 안전성 입증 문서, Mistral Discovery, 과학 AI-Lab 추가
+- 2026-12-25: 양자위상수학 증명 자료집 추가

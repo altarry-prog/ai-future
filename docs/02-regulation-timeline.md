@@ -41,6 +41,10 @@
 - 2026.12.21: 뉴욕주, AI 생성물 출처 표시법과 생성형 AI 학습 데이터 공개법 서명 발표(시행 시점은 원문 확인 필요)
 - 2026.12.22: 백악관 Super Intelligence Force 메모 공개. 기존 연방법을 AI 피해에 적극 집행하고 규정 정비 필요성을 검토하도록 함
 
+## 그 밖의 나라
+
+- 브라질: 하원이 AI 규제 법안(PL 2338/2023) 표결을 2026.12.21에서 2027년 2월 초로 연기. 12월 16일 수정안의 과징금 상한은 전 세계 매출의 2%
+
 ## 공공도서관 실무 체크
 
 - 교육·공공서비스 접근은 EU 기준으로 고위험 영역에 속합니다. 국내 법은 다르지만, 이용자 대상 AI 서비스를 만들 때 **설명 가능성·사람 감독·기록 보관**을 미리 갖추면 안전합니다.
@@ -63,10 +67,11 @@
 - AI Affairs, EU 집행위, 엔비디아의 허깅페이스 인수 심사 맡기로 (2026.12.21): https://www.aiaffairs.com/government/eu-review-nvidia-hugging-face-acquisition/
 - 유럽연합 집행위원회, EU AI 과학 패널, AI 연구 자동화와 '재귀적 자기 개선' 위험 경고 (2026.12.17): https://digital-strategy.ec.europa.eu/de/node/17900
 - Transparency Coalition, 뉴욕주 AI 투명성법 (2026.12.21): https://www.transparencycoalition.ai/news/new-york-gov-hochul-enacts-major-ai-transparency-and-disclosure-laws
+- Latin Times, 브라질 하원, AI 규제 법안 표결을 2027년 2월로 연기 (2026.12.22): https://www.latintimes.com/brazil-ai-bill-vote-delayed-february-2027-603248
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: AI기본법 개선안 공청회, 미국 칩 수출통제 법안 추가
 - 2026-12-23: 백악관 메모, EU 과학 패널 의견, 허깅페이스 인수 심사 추가
-- 2026-12-24: 뉴욕주 AI 투명성법 2건 추가
+- 2026-12-24: 뉴욕주 AI 투명성법 2건 추가 / 오후: 브라질 AI 법안 표결 연기 추가

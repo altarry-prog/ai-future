@@ -51,6 +51,8 @@
 | 오픈 모델 진영 | 1~3조 매개변수급 공개 모델 경쟁 지속 |
 
 - [전망] IBM Think (2026.12.21): 전문가 20여 명의 2027년 예측 23가지. 업무용 에이전트 활용 확대 등을 다루며, 개인 의견 모음입니다.
+- 일본 정부 (2026.12.25): 2027~2031년 민관 160조 엔 투자 계획 승인. 반도체 39.4조 엔, 피지컬 AI 4.6조 엔(목표치)
+- 일본 NEDO (2026.12.25): AI가 AI 모델을 개선하는 연구에 사카나 AI를 선정, 최대 220억 엔. 드론·로봇 팔로 시험
 
 ## 4. 주목할 기술 흐름 (종합)
 
@@ -73,9 +75,12 @@
 - Stanford HAI, 2027 전망 (2026.12.18): https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts
 - Anthropic, AI 연구 안전장치 확대 (2026.12.18): https://www.anthropic.com/news/expanding-safeguards-ai-research
 - IBM Think, IBM, 전문가 20여 명의 2027년 AI 예측 23가지 정리 (2026.12.21): https://www.ibm.com/think/news/ai-tech-trends-predictions-2027
+- 서울경제 영문판, 일본 정부, 5년간 민관 160조 엔 투자 계획 확정 — 반도체 39.4조 엔, 피지컬 AI 4.6조 엔 (2026.12.25): https://en.sedaily.com/world/2026/12/25/japan-to-invest-1320-trillion-won-in-chips-physical-ai-over
+- CASRAI, 일본 NEDO, 스스로 개선하는 AI 연구에 사카나 AI 선정 — 최대 220억 엔 (2026.12.25): https://casrai.org/news/japan-nedo-sakana-ai-recursive-self-improvement-22-billion-yen-2026
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: 스탠퍼드 HAI 2027 전망, Anthropic 사전학습 지원 차단 추가
 - 2026-12-25: IBM 2027 전망 추가
+- 2026-12-26: 일본 160조 엔 투자 계획, 사카나 AI 선정 추가

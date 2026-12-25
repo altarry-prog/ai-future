@@ -19,6 +19,8 @@
 | AI 에이전트 상거래·결제 실증, 오픈랩 | 2027년 추진, 공모 예산안 55억 원([전자신문](https://etnews.com/20261220000034), 2026.12.20 보도 기준) | 과기정통부, NIA, TTA |
 | 일본 FRONTia 예산 | 2027 회계연도 8,577억 엔 배정 계획, 예산안 단계([EconoTimes](https://econotimes.com/Japan-Budget-Plan-Includes-857-7-Billion-for-FRONTia-AI-Project-1789175), 2026.12.23 보도 기준) | 일본 경제산업성 |
 | 브라질 AI 법안 | 하원 표결 2027년 2월 초 예정 | 브라질 하원 |
+| 콜로라도 SB 26-189 | 2027.1.1 적용 시작([CASRAI](https://casrai.org/news/doj-drops-colorado-ai-law-case-2026), 2026.12.24 보도 기준) | 콜로라도주 법무장관실 |
+| 중국 AI 생성물 표시 지침 | 초안 4건, 1월 7일까지 의견 수렴([AI Brief](https://dailyaibrief.com/news/china-tc260-ai-labeling-guides-chatbots-assistants-office-U88EtCgT), 2026.12.25 보도 기준) | TC260 |
 | 엔비디아의 허깅페이스 인수 | EU가 심사 예정, 정식 신고 대기 | EU 집행위원회 |
 | 양자내성 암호 전환 | 주요 기업이 2027년 중반~말 목표로 앞당김([The Next Web](https://thenextweb.com/news/encryption-deadline-six-months-ai-security-leaders-axios), 2026.12.23 보도 기준) | NIST, 각 기업 보안 공지 |
 | OpenAI의 BSD 추측 증명 주장 | 전문가 검증 전(2026.12.20 보도 기준) | 클레이 수학연구소, 학술지 |
@@ -51,3 +53,4 @@
 - 2026-12-23: 피지컬 AI 가이드라인, 허깅페이스 인수, BSD 증명 검증 추가 / 오후: 과학 AI-Lab 정식 서비스 추가
 - 2026-12-24: 양자내성 암호 전환 추가 / 오후: AI 에이전트 결제 실증, 일본 FRONTia 예산, 브라질 법안 추가
 - 2026-12-25: 미국 칩 수출통제 법안 상태 갱신
+- 2026-12-26: 콜로라도 대체법, 중국 AI 생성물 표시 지침 추가

@@ -42,10 +42,12 @@
 - 2026.12.22: 백악관 Super Intelligence Force 메모 공개. 기존 연방법을 AI 피해에 적극 집행하고 규정 정비 필요성을 검토하도록 함
 - 2026.12.23: 샘 올트먼 OpenAI 대표가 최첨단 AI의 능력 한도를 정하는 연방기관 신설을 제안(개인 제안, 법안 아님)
 - 2026.12.24: 트럼프 대통령이 칩 수출통제 강화법에 서명하겠다고 밝힌 것으로 보도(서명 전)
+- 2026.12.24: 뉴욕주, 데이터센터 규제법 서명 발표. 20MW 이상은 2040년까지 재생에너지 70% 이상, 36MW 이상은 신규 허가 중단을 환경영향 검토 뒤 6개월 연장
 
 ## 그 밖의 나라
 
 - 브라질: 하원이 AI 규제 법안(PL 2338/2023) 표결을 2026.12.21에서 2027년 2월 초로 연기. 12월 16일 수정안의 과징금 상한은 전 세계 매출의 2%
+- 네덜란드: 암스테르담 법원이 Meta 스마트 안경 판매 중단과 촬영 자료의 AI 학습 금지를 명령(2026.12.24, 임시 판단). 이행 강제금은 2027.1.18부터이며 Meta는 항소 예정
 
 ## 공공도서관 실무 체크
 
@@ -72,6 +74,8 @@
 - Latin Times, 브라질 하원, AI 규제 법안 표결을 2027년 2월로 연기 (2026.12.22): https://www.latintimes.com/brazil-ai-bill-vote-delayed-february-2027-603248
 - TechCrunch, 샘 올트먼, 최첨단 AI의 능력 한도를 정하는 미국 연방기관 신설 제안 (2026.12.23): https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
 - Kantan.News (NBC 인터뷰 인용), 트럼프 대통령, AI 칩 수출통제 강화법에 서명하겠다고 밝혀 — 아직 서명 전 (2026.12.24): https://kantan.news/news/trump-announces-he-will-sign-comprehensive-chip-export-restriction-law-targeting-china
+- 뉴욕주지사실, 뉴욕주, 대형 데이터센터 규제법 서명 — 36MW 이상 신규 허가 중단 연장 (2026.12.24): https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law
+- CASRAI, 네덜란드 법원, Meta 스마트 안경 판매 중단과 촬영 자료의 AI 학습 금지 명령 (2026.12.24): https://casrai.org/news/amsterdam-court-meta-smart-glasses-ai-training-ban-2026
 
 ## 업데이트 기록
 
@@ -79,4 +83,4 @@
 - 2026-12-22: AI기본법 개선안 공청회, 미국 칩 수출통제 법안 추가
 - 2026-12-23: 백악관 메모, EU 과학 패널 의견, 허깅페이스 인수 심사 추가
 - 2026-12-24: 뉴욕주 AI 투명성법 2건 추가 / 오후: 브라질 AI 법안 표결 연기 추가
-- 2026-12-25: 연방 AI 기관 제안, 칩 수출통제법 서명 의사 추가
+- 2026-12-25: 연방 AI 기관 제안, 칩 수출통제법 서명 의사 추가 / 오후: 뉴욕주 데이터센터 규제법, 네덜란드 스마트 안경 판결 추가

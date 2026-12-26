@@ -3,7 +3,7 @@
 앞으로 나올 AI 기술, 기관 전망, 규제 일정, AI 과학 연구를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-future/
-- **마지막 갱신**: 2026-12-26
+- **마지막 갱신**: 2026-12-27
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
@@ -17,9 +17,9 @@
 - **2026-12-24** [규제·법] [트럼프 대통령, AI 칩 수출통제 강화법에 서명하겠다고 밝혀 — 아직 서명 전](https://kantan.news/news/trump-announces-he-will-sign-comprehensive-chip-export-restriction-law-targeting-china)
 - **2026-12-24** [규제·법] [네덜란드 법원, Meta 스마트 안경 판매 중단과 촬영 자료의 AI 학습 금지 명령](https://casrai.org/news/amsterdam-court-meta-smart-glasses-ai-training-ban-2026)
 - **2026-12-24** [규제·법] [뉴욕주, 대형 데이터센터 규제법 서명 — 36MW 이상 신규 허가 중단 연장](https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law)
+- **2026-12-24** [규제·법] [인도, AI 전용 법이 필요한지 의견 수렴 — AI 에이전트가 권한을 넘었을 때의 책임도 물어](https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/)
 - **2026-12-23** [AI과학] [과기정통부, 연구용 AI 플랫폼 '과학 AI-Lab' 핵심 기능 구현 — 2027년 상반기 정식 서비스 목표](https://www.dailian.co.kr/news/view/1731140/%EA%B3%BC%EA%B8%B0%EC%A0%95%ED%86%B5%EB%B6%80-%E2%80%98%EA%B3%BC%ED%95%99-AI-Lab%E2%80%99-%ED%95%B5%EC%8B%AC-2026)
 - **2026-12-23** [전망] [[전망] 주요 기업 보안 책임자들, 암호 교체에 6개월도 없을 가능성에 대비 — Axios 보도](https://thenextweb.com/news/encryption-deadline-six-months-ai-security-leaders-axios)
-- **2026-12-23** [로드맵] [일본, 2027 회계연도 피지컬 AI 사업 'FRONTia'에 8,577억 엔 배정 계획](https://econotimes.com/Japan-Budget-Plan-Includes-857-7-Billion-for-FRONTia-AI-Project-1789175)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

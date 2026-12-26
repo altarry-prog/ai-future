@@ -51,6 +51,8 @@
 - 네덜란드: 암스테르담 법원이 Meta 스마트 안경 판매 중단과 촬영 자료의 AI 학습 금지를 명령(2026.12.24, 임시 판단). 이행 강제금은 2027.1.18부터이며 Meta는 항소 예정
 - 중국: TC260이 챗봇·기기 비서·사무용 도구의 AI 생성물 표시 지침 등 초안 4건 공개(2026.12.25 보도). 의견 수렴은 1월 7일까지
 - 중국: 국가데이터국이 합법적으로 얻은 데이터의 AI 학습·추론 이용 규칙을 서두르겠다고 발표(2026.12.25). 최종안 시점은 미정
+- 인도: 전자정보기술부가 AI 전용 법의 필요성과 AI 에이전트 책임에 관한 협의 문서 공개(2026.12.24). 의견 수렴은 2027.1.31까지
+- 일본: 내각부 실무단이 고성능 AI 사업자의 피해 예방·보고 의무를 법제화하는 초안 공개(2026.12.18 의견 수렴 시작, 2027.1.17 마감). 법안 아님
 
 ## 공공도서관 실무 체크
 
@@ -83,6 +85,8 @@
 - AI Brief, 중국, 챗봇·기기 비서·사무용 도구의 AI 생성물 표시 지침 초안 공개 (2026.12.25): https://dailyaibrief.com/news/china-tc260-ai-labeling-guides-chatbots-assistants-office-U88EtCgT
 - AI Weekly, 중국 국가데이터국 AI 학습 데이터 규칙 (2026.12.25): https://aiweekly.co/alerts/chinas-nda-to-speed-up-rules-for-ai-training-on-lawful-data
 - 알자지라, 칩 수출통제법 해설 (2026.12.25): https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know
+- PPC Land, 인도 AI 법 협의 (2026.12.24): https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/
+- Tokyo Brief, 일본 AI 실무단 초안 (2026.12.21): https://tokyobrief.com/articles/japan-ai-working-group-binding-safety-duties-public-comment
 
 ## 업데이트 기록
 
@@ -92,3 +96,4 @@
 - 2026-12-24: 뉴욕주 AI 투명성법 2건 추가 / 오후: 브라질 AI 법안 표결 연기 추가
 - 2026-12-25: 연방 AI 기관 제안, 칩 수출통제법 서명 의사 추가 / 오후: 뉴욕주 데이터센터 규제법, 네덜란드 스마트 안경 판결 추가
 - 2026-12-26: 콜로라도 AI법 소송 취하, 중국 AI 생성물 표시 지침 초안 추가 / 오후: 중국 AI 학습 데이터 규칙, 칩 수출통제법 서명 기한 추가
+- 2026-12-27: 인도 AI 법 협의, 일본 AI 안전 의무 초안 추가

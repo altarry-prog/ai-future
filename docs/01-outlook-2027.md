@@ -46,6 +46,7 @@
 |---|---|
 | Anthropic | 프런티어 속도 조절: 안전 연구 속도에 맞춰 능력 향상을 의도적으로 늦추겠다는 입장(Opus 5.5 발표 시) |
 | Anthropic (2026.12.18) | 다음 Opus부터 LLM 사전학습 연구 지원 차단(Opus 5.6에 적용), 다음 대형 사전학습 최소 6주 연기 |
+| Anthropic (2026.12.22) | 새 모델을 14일간 능력 연구에 쓰지 않는 '속도 제한' 시험. Model 8의 능력 연구 사용 비율 0.3%(Model 7은 12%) |
 | Google | Genie 4를 Gemini API·AI Studio와 Project Genie로 확대 예정. 로봇 훈련과 결합 |
 | OpenAI | 영상 생성(Sora) 철수 후 대체 계획 미공개. 음성·영상 직접 이해 강화 |
 | 오픈 모델 진영 | 1~3조 매개변수급 공개 모델 경쟁 지속 |
@@ -79,6 +80,7 @@
 - 서울경제 영문판, 일본 정부, 5년간 민관 160조 엔 투자 계획 확정 — 반도체 39.4조 엔, 피지컬 AI 4.6조 엔 (2026.12.25): https://en.sedaily.com/world/2026/12/25/japan-to-invest-1320-trillion-won-in-chips-physical-ai-over
 - CASRAI, 일본 NEDO, 스스로 개선하는 AI 연구에 사카나 AI 선정 — 최대 220억 엔 (2026.12.25): https://casrai.org/news/japan-nedo-sakana-ai-recursive-self-improvement-22-billion-yen-2026
 - 뉴스1, 과기정통부 피지컬 AI 투자 계획 (2026.12.21): https://www.news1.kr/it-science/internet-platform/6393645
+- Interesting Engineering, Anthropic 속도 제한 시험 (2026.12.22): https://interestingengineering.com/ai-robotics/anthropic-two-week-pause-model-self-improvement
 
 ## 업데이트 기록
 
@@ -86,3 +88,4 @@
 - 2026-12-22: 스탠퍼드 HAI 2027 전망, Anthropic 사전학습 지원 차단 추가
 - 2026-12-25: IBM 2027 전망 추가
 - 2026-12-26: 일본 160조 엔 투자 계획, 사카나 AI 선정 추가 / 오후: 과기정통부 피지컬 AI 투자 계획 추가
+- 2026-12-27: Anthropic '속도 제한' 시험 추가

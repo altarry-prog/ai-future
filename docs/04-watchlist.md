@@ -22,6 +22,8 @@
 | 콜로라도 SB 26-189 | 2027.1.1 적용 시작([CASRAI](https://casrai.org/news/doj-drops-colorado-ai-law-case-2026), 2026.12.24 보도 기준) | 콜로라도주 법무장관실 |
 | 중국 AI 생성물 표시 지침 | 초안 4건, 1월 7일까지 의견 수렴([AI Brief](https://dailyaibrief.com/news/china-tc260-ai-labeling-guides-chatbots-assistants-office-U88EtCgT), 2026.12.25 보도 기준) | TC260 |
 | 중국 AI 학습 데이터 이용 규칙 | 12개 항 초안 의견 수렴 완료, 최종안 시점 미정([AI Weekly](https://aiweekly.co/alerts/chinas-nda-to-speed-up-rules-for-ai-training-on-lawful-data), 2026.12.26 보도 기준) | 중국 국가데이터국 |
+| 인도 AI 법 협의 | 의견 수렴 2027.1.31까지([PPC Land](https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/), 2026.12.24 보도 기준) | 인도 전자정보기술부 |
+| 일본 고성능 AI 안전 의무 | 실무단 초안, 의견 수렴 2027.1.17까지([Tokyo Brief](https://tokyobrief.com/articles/japan-ai-working-group-binding-safety-duties-public-comment), 2026.12.21 보도 기준) | 일본 내각부 |
 | 엔비디아의 허깅페이스 인수 | EU가 심사 예정, 정식 신고 대기 | EU 집행위원회 |
 | 양자내성 암호 전환 | 주요 기업이 2027년 중반~말 목표로 앞당김([The Next Web](https://thenextweb.com/news/encryption-deadline-six-months-ai-security-leaders-axios), 2026.12.23 보도 기준) | NIST, 각 기업 보안 공지 |
 | OpenAI의 BSD 추측 증명 주장 | 전문가 검증 전(2026.12.20 보도 기준) | 클레이 수학연구소, 학술지 |
@@ -55,3 +57,4 @@
 - 2026-12-24: 양자내성 암호 전환 추가 / 오후: AI 에이전트 결제 실증, 일본 FRONTia 예산, 브라질 법안 추가
 - 2026-12-25: 미국 칩 수출통제 법안 상태 갱신
 - 2026-12-26: 콜로라도 대체법, 중국 AI 생성물 표시 지침 추가 / 오후: 중국 AI 학습 데이터 규칙 추가, 미국 칩 법안 서명 기한 갱신
+- 2026-12-27: 인도 AI 법 협의, 일본 AI 안전 의무 추가

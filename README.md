@@ -3,23 +3,23 @@
 앞으로 나올 AI 기술, 기관 전망, 규제 일정, AI 과학 연구를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-future/
-- **마지막 갱신**: 2026-12-27
+- **마지막 갱신**: 2026-12-28
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-26** [규제·법] [서구 6개국 국민 62~80% "AI 기업의 책임 있는 개발을 믿지 않는다" — YouGov 조사](https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation)
 - **2026-12-25** [로드맵] [일본 정부, 5년간 민관 160조 엔 투자 계획 확정 — 반도체 39.4조 엔, 피지컬 AI 4.6조 엔](https://en.sedaily.com/world/2026/12/25/japan-to-invest-1320-trillion-won-in-chips-physical-ai-over)
 - **2026-12-25** [차세대기술] [일본 NEDO, 스스로 개선하는 AI 연구에 사카나 AI 선정 — 최대 220억 엔](https://casrai.org/news/japan-nedo-sakana-ai-recursive-self-improvement-22-billion-yen-2026)
 - **2026-12-25** [규제·법] [중국, 챗봇·기기 비서·사무용 도구의 AI 생성물 표시 지침 초안 공개](https://dailyaibrief.com/news/china-tc260-ai-labeling-guides-chatbots-assistants-office-U88EtCgT)
 - **2026-12-25** [규제·법] [중국 국가데이터국, 합법적으로 얻은 데이터의 AI 학습 이용 규칙을 서두르기로](https://aiweekly.co/alerts/chinas-nda-to-speed-up-rules-for-ai-training-on-lawful-data)
+- **2026-12-25** [규제·법] [공개 AI 진영, 모델 내려받기 신원 등록 법안에 반대 — 2027년 2월 워싱턴 행사 계획](https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face)
 - **2026-12-24** [규제·법] [트럼프 대통령, AI 칩 수출통제 강화법에 서명하겠다고 밝혀 — 아직 서명 전](https://kantan.news/news/trump-announces-he-will-sign-comprehensive-chip-export-restriction-law-targeting-china)
 - **2026-12-24** [규제·법] [네덜란드 법원, Meta 스마트 안경 판매 중단과 촬영 자료의 AI 학습 금지 명령](https://casrai.org/news/amsterdam-court-meta-smart-glasses-ai-training-ban-2026)
 - **2026-12-24** [규제·법] [뉴욕주, 대형 데이터센터 규제법 서명 — 36MW 이상 신규 허가 중단 연장](https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law)
 - **2026-12-24** [규제·법] [인도, AI 전용 법이 필요한지 의견 수렴 — AI 에이전트가 권한을 넘었을 때의 책임도 물어](https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/)
-- **2026-12-23** [AI과학] [과기정통부, 연구용 AI 플랫폼 '과학 AI-Lab' 핵심 기능 구현 — 2027년 상반기 정식 서비스 목표](https://www.dailian.co.kr/news/view/1731140/%EA%B3%BC%EA%B8%B0%EC%A0%95%ED%86%B5%EB%B6%80-%E2%80%98%EA%B3%BC%ED%95%99-AI-Lab%E2%80%99-%ED%95%B5%EC%8B%AC-2026)
-- **2026-12-23** [전망] [[전망] 주요 기업 보안 책임자들, 암호 교체에 6개월도 없을 가능성에 대비 — Axios 보도](https://thenextweb.com/news/encryption-deadline-six-months-ai-security-leaders-axios)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
@@ -37,7 +37,7 @@
 ## 주간 보고서
 
 <!-- WEEKLY:START -->
-- (첫 보고서는 2026년 12월 21일 월요일에 나옵니다)
+- [2026-W53 (12.21 ~ 12.27)](reports/weekly/2026-W53.md)
 <!-- WEEKLY:END -->
 
 ## 같은 시리즈

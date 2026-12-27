@@ -20,6 +20,7 @@
 | 일본 FRONTia 예산 | 2027 회계연도 8,577억 엔 배정 계획, 예산안 단계([EconoTimes](https://econotimes.com/Japan-Budget-Plan-Includes-857-7-Billion-for-FRONTia-AI-Project-1789175), 2026.12.23 보도 기준) | 일본 경제산업성 |
 | 브라질 AI 법안 | 하원 표결 2027년 2월 초 예정 | 브라질 하원 |
 | 콜로라도 SB 26-189 | 2027.1.1 적용 시작([CASRAI](https://casrai.org/news/doj-drops-colorado-ai-law-case-2026), 2026.12.24 보도 기준) | 콜로라도주 법무장관실 |
+| 미국 TRACE 법안 | 하원 발의(2026.12.9), 이번 회기에 처리되지 않으면 폐기. 새 의회 재발의 여부 확인([The Next Web](https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face), 2026.12.25 보도 기준) | 미국 의회 |
 | 중국 AI 생성물 표시 지침 | 초안 4건, 1월 7일까지 의견 수렴([AI Brief](https://dailyaibrief.com/news/china-tc260-ai-labeling-guides-chatbots-assistants-office-U88EtCgT), 2026.12.25 보도 기준) | TC260 |
 | 중국 AI 학습 데이터 이용 규칙 | 12개 항 초안 의견 수렴 완료, 최종안 시점 미정([AI Weekly](https://aiweekly.co/alerts/chinas-nda-to-speed-up-rules-for-ai-training-on-lawful-data), 2026.12.26 보도 기준) | 중국 국가데이터국 |
 | 인도 AI 법 협의 | 의견 수렴 2027.1.31까지([PPC Land](https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/), 2026.12.24 보도 기준) | 인도 전자정보기술부 |
@@ -58,3 +59,4 @@
 - 2026-12-25: 미국 칩 수출통제 법안 상태 갱신
 - 2026-12-26: 콜로라도 대체법, 중국 AI 생성물 표시 지침 추가 / 오후: 중국 AI 학습 데이터 규칙 추가, 미국 칩 법안 서명 기한 갱신
 - 2026-12-27: 인도 AI 법 협의, 일본 AI 안전 의무 추가
+- 2026-12-28: 미국 TRACE 법안 추가

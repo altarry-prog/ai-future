@@ -52,6 +52,7 @@
 | 오픈 모델 진영 | 1~3조 매개변수급 공개 모델 경쟁 지속 |
 
 - [전망] IBM Think (2026.12.21): 전문가 20여 명의 2027년 예측 23가지. 업무용 에이전트 활용 확대 등을 다루며, 개인 의견 모음입니다.
+- [전망] Anthropic 공동창업자 잭 클라크 (2026.12.15 인터뷰, 12.23 보도): 2027년의 변화가 올해의 10배처럼 느껴질 것이며, AI의 자기 개선이 이르면 2027년에 시작될 수 있다고 예상(개인 의견)
 - 일본 정부 (2026.12.25): 2027~2031년 민관 160조 엔 투자 계획 승인. 반도체 39.4조 엔, 피지컬 AI 4.6조 엔(목표치)
 - 일본 NEDO (2026.12.25): AI가 AI 모델을 개선하는 연구에 사카나 AI를 선정, 최대 220억 엔. 드론·로봇 팔로 시험
 - 과기정통부 (2026.12.21): 2027년 피지컬 AI에 5,080억 원, 2030년까지 총 1조 9,500억 원 투입 계획. 훈련센터·데이터 라이브러리 등 새 사업 4개 포함
@@ -81,6 +82,7 @@
 - CASRAI, 일본 NEDO, 스스로 개선하는 AI 연구에 사카나 AI 선정 — 최대 220억 엔 (2026.12.25): https://casrai.org/news/japan-nedo-sakana-ai-recursive-self-improvement-22-billion-yen-2026
 - 뉴스1, 과기정통부 피지컬 AI 투자 계획 (2026.12.21): https://www.news1.kr/it-science/internet-platform/6393645
 - Interesting Engineering, Anthropic 속도 제한 시험 (2026.12.22): https://interestingengineering.com/ai-robotics/anthropic-two-week-pause-model-self-improvement
+- Yahoo Finance (Moneywise), 잭 클라크 2027 전망 (2026.12.23): https://finance.yahoo.com/technology/ai/articles/anthropic-cofounder-says-sleep-because-131500033.html
 
 ## 업데이트 기록
 
@@ -89,3 +91,4 @@
 - 2026-12-25: IBM 2027 전망 추가
 - 2026-12-26: 일본 160조 엔 투자 계획, 사카나 AI 선정 추가 / 오후: 과기정통부 피지컬 AI 투자 계획 추가
 - 2026-12-27: Anthropic '속도 제한' 시험 추가
+- 2026-12-28: 잭 클라크 2027 전망 추가

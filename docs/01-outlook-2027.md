@@ -56,6 +56,10 @@
 - 일본 정부 (2026.12.25): 2027~2031년 민관 160조 엔 투자 계획 승인. 반도체 39.4조 엔, 피지컬 AI 4.6조 엔(목표치)
 - 일본 NEDO (2026.12.25): AI가 AI 모델을 개선하는 연구에 사카나 AI를 선정, 최대 220억 엔. 드론·로봇 팔로 시험
 - 과기정통부 (2026.12.21): 2027년 피지컬 AI에 5,080억 원, 2030년까지 총 1조 9,500억 원 투입 계획. 훈련센터·데이터 라이브러리 등 새 사업 4개 포함
+- 청와대 (2026.12.28): 2027년 AI 전략 방향으로 경제성장·안전·'AI 기본사회'를 제시. 3대 대형 사업은 반도체·데이터센터·피지컬 AI
+- 중국 공업정보화부 (2026.12.25~26 회의): 2027년 과제로 제조업 AI, 휴머노이드 기술 공모, 대형 AI 연산 단지, 6G를 선정
+- 인도 (2026.12.27 보도): 매개변수 1조 개 모델을 만들 자국 기업 최소 2곳 지원 추진
+- 지난 전망 점검: TIME이 2026년 AI 예측 5가지를 채점(2026.12.28). 사이버 공격 A+, 정치 쟁점화 A, 과학 B+, AI 쇼핑 B-, AI 동반자 D+
 
 ## 4. 주목할 기술 흐름 (종합)
 
@@ -83,6 +87,10 @@
 - 뉴스1, 과기정통부 피지컬 AI 투자 계획 (2026.12.21): https://www.news1.kr/it-science/internet-platform/6393645
 - Interesting Engineering, Anthropic 속도 제한 시험 (2026.12.22): https://interestingengineering.com/ai-robotics/anthropic-two-week-pause-model-self-improvement
 - Yahoo Finance (Moneywise), 잭 클라크 2027 전망 (2026.12.23): https://finance.yahoo.com/technology/ai/articles/anthropic-cofounder-says-sleep-because-131500033.html
+- 뉴스후플러스, 청와대 2027년 AI 국가전략 (2026.12.28): https://www.newswhoplus.com/news/articleView.html?idxno=78245
+- TNGlobal, 중국 2027년 산업 AI 과제 (2026.12.28): https://technode.global/2026/12/28/china-2027-industrial-ai-robotics-6g
+- AI Brief, 인도 1조 매개변수 모델 지원 (2026.12.27): https://dailyaibrief.com/news/india-aims-to-back-two-trillion-parameter-ai-model-builders-QQTk7aCo
+- TIME, 2026년 AI 예측 채점 (2026.12.28): https://time.com/article/2026/12/28/grading-2026-ai-predictions
 
 ## 업데이트 기록
 
@@ -92,3 +100,4 @@
 - 2026-12-26: 일본 160조 엔 투자 계획, 사카나 AI 선정 추가 / 오후: 과기정통부 피지컬 AI 투자 계획 추가
 - 2026-12-27: Anthropic '속도 제한' 시험 추가
 - 2026-12-28: 잭 클라크 2027 전망 추가
+- 2026-12-29: 청와대·중국·인도 2027년 계획, TIME 예측 채점 추가

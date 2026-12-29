@@ -10,6 +10,9 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-29** [로드맵] [과기정통부, 보안 특화 AI 중간 버전을 2027년 1월 현장 투입 — 완성 목표는 7월](https://view.asiae.co.kr/article/2026122914435925887)
+- **2026-12-29** [규제·법] [제프리 힌튼, 최고 성능 공개 모델의 배포 금지 주장 — "2027년 체르노빌급 AI 사고 가능성" 경고](https://www.aitimes.com/news/articleView.html?idxno=218961)
+- **2026-12-28** [전망] [[전망] 기업 임원들의 2027년 AI 예측 — 에이전트 신원 확인과 성과 입증이 과제](https://theaiinsider.tech/2026/12/28/ais-next-chapter-industry-leaders-share-their-predictions-for-2027/)
 - **2026-12-28** [규제·법] [중국 첫 종합 AI 법 초안, 전인대 상무위 1차 심의 — 6장 81조](https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/)
 - **2026-12-28** [로드맵] [청와대, 2027년 AI 국가전략 방향 제시 — 경제성장·안전·'AI 기본사회'](https://www.newswhoplus.com/news/articleView.html?idxno=78245)
 - **2026-12-28** [로드맵] [중국 공업정보화부, 2027년 중점 과제에 제조업 AI·휴머노이드·6G 포함](https://technode.global/2026/12/28/china-2027-industrial-ai-robotics-6g)
@@ -17,9 +20,6 @@
 - **2026-12-27** [규제·법] [트럼프 대통령, AI 칩 수출통제 강화법에 서명하지 않겠다고 말 바꿔 — 법안 진행은 막지 않기로](https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/)
 - **2026-12-27** [로드맵] [인도, 매개변수 1조 개 AI 모델을 만들 자국 기업 최소 2곳 지원 추진](https://dailyaibrief.com/news/india-aims-to-back-two-trillion-parameter-ai-model-builders-QQTk7aCo)
 - **2026-12-26** [규제·법] [서구 6개국 국민 62~80% "AI 기업의 책임 있는 개발을 믿지 않는다" — YouGov 조사](https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation)
-- **2026-12-25** [규제·법] [공개 AI 진영, 모델 내려받기 신원 등록 법안에 반대 — 2027년 2월 워싱턴 행사 계획](https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face)
-- **2026-12-25** [로드맵] [일본 정부, 5년간 민관 160조 엔 투자 계획 확정 — 반도체 39.4조 엔, 피지컬 AI 4.6조 엔](https://en.sedaily.com/world/2026/12/25/japan-to-invest-1320-trillion-won-in-chips-physical-ai-over)
-- **2026-12-25** [차세대기술] [일본 NEDO, 스스로 개선하는 AI 연구에 사카나 AI 선정 — 최대 220억 엔](https://casrai.org/news/japan-nedo-sakana-ai-recursive-self-improvement-22-billion-yen-2026)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

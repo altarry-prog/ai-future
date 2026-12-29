@@ -60,6 +60,9 @@
 - 중국 공업정보화부 (2026.12.25~26 회의): 2027년 과제로 제조업 AI, 휴머노이드 기술 공모, 대형 AI 연산 단지, 6G를 선정
 - 인도 (2026.12.27 보도): 매개변수 1조 개 모델을 만들 자국 기업 최소 2곳 지원 추진
 - 지난 전망 점검: TIME이 2026년 AI 예측 5가지를 채점(2026.12.28). 사이버 공격 A+, 정치 쟁점화 A, 과학 B+, AI 쇼핑 B-, AI 동반자 D+
+- 과기정통부 (2026.12.29): 보안 특화 AI 중간 버전을 2027년 1월 현장에 투입. 완성 목표는 2027년 7월
+- [전망] 제프리 힌튼 (2026.12.27 방송): 2027년에 체르노빌급 AI 사고가 날 수 있다며 최고 성능 모델의 가중치 공개 금지를 주장. 구체적 기준은 제시하지 않음
+- [전망] AI Insider (2026.12.28): 기업 임원들이 에이전트 신원 확인과 AI 성과 입증을 2027년 과제로 꼽음
 
 ## 4. 주목할 기술 흐름 (종합)
 
@@ -91,6 +94,9 @@
 - TNGlobal, 중국 2027년 산업 AI 과제 (2026.12.28): https://technode.global/2026/12/28/china-2027-industrial-ai-robotics-6g
 - AI Brief, 인도 1조 매개변수 모델 지원 (2026.12.27): https://dailyaibrief.com/news/india-aims-to-back-two-trillion-parameter-ai-model-builders-QQTk7aCo
 - TIME, 2026년 AI 예측 채점 (2026.12.28): https://time.com/article/2026/12/28/grading-2026-ai-predictions
+- 아시아경제, 보안 특화 AI 조기 투입 (2026.12.29): https://view.asiae.co.kr/article/2026122914435925887
+- AI타임스, 힌튼의 공개 모델 금지 주장 (2026.12.29): https://www.aitimes.com/news/articleView.html?idxno=218961
+- AI Insider, 기업 임원 2027 예측 (2026.12.28): https://theaiinsider.tech/2026/12/28/ais-next-chapter-industry-leaders-share-their-predictions-for-2027/
 
 ## 업데이트 기록
 
@@ -100,4 +106,4 @@
 - 2026-12-26: 일본 160조 엔 투자 계획, 사카나 AI 선정 추가 / 오후: 과기정통부 피지컬 AI 투자 계획 추가
 - 2026-12-27: Anthropic '속도 제한' 시험 추가
 - 2026-12-28: 잭 클라크 2027 전망 추가
-- 2026-12-29: 청와대·중국·인도 2027년 계획, TIME 예측 채점 추가
+- 2026-12-29: 청와대·중국·인도 2027년 계획, TIME 예측 채점 추가 / 오후: 보안 특화 AI 일정, 힌튼 경고, 기업 임원 예측 추가

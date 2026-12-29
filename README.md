@@ -3,23 +3,23 @@
 앞으로 나올 AI 기술, 기관 전망, 규제 일정, AI 과학 연구를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-future/
-- **마지막 갱신**: 2026-12-29
+- **마지막 갱신**: 2026-12-30
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
-- **2026-12-29** [로드맵] [과기정통부, 보안 특화 AI 중간 버전을 2027년 1월 현장 투입 — 완성 목표는 7월](https://view.asiae.co.kr/article/2026122914435925887)
+- **2026-12-29** [AI과학] [익명 계정, AI로 쓴 것으로 보이는 '랭글랜즈 상호성' 증명 코드 1,816만 줄 공개 — 수학계 검증 전](https://mlq.ai/news/anonymous-lean-upload-claims-langlands-proof-as-mit-checks-pass-5-of-8/)
 - **2026-12-29** [규제·법] [제프리 힌튼, 최고 성능 공개 모델의 배포 금지 주장 — "2027년 체르노빌급 AI 사고 가능성" 경고](https://www.aitimes.com/news/articleView.html?idxno=218961)
+- **2026-12-29** [로드맵] [과기정통부, 보안 특화 AI 중간 버전을 2027년 1월 현장 투입 — 완성 목표는 7월](https://view.asiae.co.kr/article/2026122914435925887)
+- **2026-12-28** [전망] [[전망] 일리노이대 교수의 2027년 AI 예측 10가지 — 항목마다 확률을 붙여 공개](https://giesbusiness.illinois.edu/news/2026/12/28/ten-predictions-for-ai-in-2027)
 - **2026-12-28** [전망] [[전망] 기업 임원들의 2027년 AI 예측 — 에이전트 신원 확인과 성과 입증이 과제](https://theaiinsider.tech/2026/12/28/ais-next-chapter-industry-leaders-share-their-predictions-for-2027/)
-- **2026-12-28** [규제·법] [중국 첫 종합 AI 법 초안, 전인대 상무위 1차 심의 — 6장 81조](https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/)
-- **2026-12-28** [로드맵] [청와대, 2027년 AI 국가전략 방향 제시 — 경제성장·안전·'AI 기본사회'](https://www.newswhoplus.com/news/articleView.html?idxno=78245)
-- **2026-12-28** [로드맵] [중국 공업정보화부, 2027년 중점 과제에 제조업 AI·휴머노이드·6G 포함](https://technode.global/2026/12/28/china-2027-industrial-ai-robotics-6g)
 - **2026-12-28** [전망] [TIME, 올해 초 내놓은 2026년 AI 예측 5가지 채점 — 사이버 공격 A+, AI 동반자 D+](https://time.com/article/2026/12/28/grading-2026-ai-predictions)
-- **2026-12-27** [규제·법] [트럼프 대통령, AI 칩 수출통제 강화법에 서명하지 않겠다고 말 바꿔 — 법안 진행은 막지 않기로](https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/)
+- **2026-12-28** [로드맵] [중국 공업정보화부, 2027년 중점 과제에 제조업 AI·휴머노이드·6G 포함](https://technode.global/2026/12/28/china-2027-industrial-ai-robotics-6g)
+- **2026-12-28** [로드맵] [청와대, 2027년 AI 국가전략 방향 제시 — 경제성장·안전·'AI 기본사회'](https://www.newswhoplus.com/news/articleView.html?idxno=78245)
+- **2026-12-28** [규제·법] [중국 첫 종합 AI 법 초안, 전인대 상무위 1차 심의 — 6장 81조](https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/)
 - **2026-12-27** [로드맵] [인도, 매개변수 1조 개 AI 모델을 만들 자국 기업 최소 2곳 지원 추진](https://dailyaibrief.com/news/india-aims-to-back-two-trillion-parameter-ai-model-builders-QQTk7aCo)
-- **2026-12-26** [규제·법] [서구 6개국 국민 62~80% "AI 기업의 책임 있는 개발을 믿지 않는다" — YouGov 조사](https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

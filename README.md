@@ -10,16 +10,16 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-31** [전망] [[전망] 알자지라가 모은 2027년 AI 전망 — 빅테크 5곳 투자 약 1조 2,000억 달러, 기업 59%는 일자리 재편 계획](https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict)
 - **2026-12-30** [전망] [[전망] TIME 기자들의 2027년 AI 예측 5가지 — 의회 조사, 주 정부 규제 가속, 자율무기 확산](https://time.com/article/2026/12/30/ai-predictions-2027/)
 - **2026-12-30** [규제·법] [미국 AI 칩 수출통제 강화법, 2027년 1월 1일 발효 예정 — 중국 등에 첨단 AI 칩 수출 허가 금지](https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/)
 - **2026-12-30** [전망] [[전망] Microsoft AI 대표 술레이만의 2027년 예측 15가지 — 학습 계산량은 2026년 초의 약 10배](https://www.chaincatcher.com/en/article/2316279)
 - **2026-12-30** [규제·법] [과기정통부, 고영향 AI의 신뢰성 검·인증 안내서 발간 — 위험관리·설명·사람 감독 등 5개 의무별 기준](https://www.ddaily.co.kr/page/view/2026123010415900399)
 - **2026-12-30** [로드맵] [정부, 2027년 최고 수준 AI 개발에 4조 6,450억 원 투입 — 민관 합작회사 세우고 GPU 3만 3,000장 배분](https://www.dailian.co.kr/news/view/1733732/%EC%A0%95%EB%B6%80-%EC%84%B8%EA%B3%84-%EC%B5%9C%EA%B3%A0-AI-%EA%B0%9C%EB%B0%9C-46%EC%A1%B0%EC%9B%90-2026)
+- **2026-12-29** [규제·법] [미국 하원, 2027년 2월 9일 AI 청문회 예고 — 올트먼·아모데이·피차이·머스크·저커버그 증언 예정](https://www.yahoo.com/news/politics/articles/amodei-altman-musk-zuckerberg-testify-155708141.html)
 - **2026-12-29** [규제·법] [OpenAI·Anthropic 등 전·현직 연구자 7명, 안전 기준이 낮아졌다고 선서 진술 — 4개 주 소송에 제출](https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations)
 - **2026-12-29** [규제·법] [산업부·노동부, 휴머노이드 로봇 안전가이드 마련 — 안전조치를 하면 울타리 없이 함께 작업](https://www.sentv.co.kr/article/view/sentv202612290011)
 - **2026-12-29** [AI과학] [익명 계정, AI로 쓴 것으로 보이는 '랭글랜즈 상호성' 증명 코드 1,816만 줄 공개 — 수학계 검증 전](https://mlq.ai/news/anonymous-lean-upload-claims-langlands-proof-as-mit-checks-pass-5-of-8/)
-- **2026-12-29** [규제·법] [제프리 힌튼, 최고 성능 공개 모델의 배포 금지 주장 — "2027년 체르노빌급 AI 사고 가능성" 경고](https://www.aitimes.com/news/articleView.html?idxno=218961)
-- **2026-12-29** [로드맵] [과기정통부, 보안 특화 AI 중간 버전을 2027년 1월 현장 투입 — 완성 목표는 7월](https://view.asiae.co.kr/article/2026122914435925887)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

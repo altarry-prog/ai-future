@@ -53,6 +53,7 @@
 - 2026.12.9: 특정 AI 도구를 올리거나 내려받는 사람을 등록하게 하는 TRACE 법안 하원 발의. 허깅페이스·모질라 등 반대(2026.12.25 보도), 2027.2.2 워싱턴 행사 예정
 - 2026.12.22: 연방법원이 버몬트주 선거용 AI 가짜 영상 표시법(Act 75)을 상대로 한 소송을 각하. 원고 측은 항소 검토 중(2026.12.30 보도)
 - 2026.12: 4개 주 법무장관이 독립 검토 전까지 첨단 AI 출시를 멈춰 달라고 소송. 전·현직 연구자 7명의 선서 진술 제출(2026.12.29 보도, 기업들은 반박)
+- 2027.2.9(예정): 하원 에너지·상업위원회 AI 청문회. OpenAI·Anthropic·Google·Meta 대표와 일론 머스크 증언 예정(2026.12.29 발표)
 
 ## 그 밖의 나라
 
@@ -111,6 +112,7 @@
 - CBS News, 칩 수출통제 강화법 내용 (2026.12.30): https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/
 - VTDigger, 버몬트주 AI 선거 영상법 판결 (2026.12.30): https://vtdigger.org/2026/12/30/federal-judge-upholds-vermonts-ai-political-media-regulation-law
 - The Next Web, AI 연구자 선서 진술 (2026.12.29): https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations
+- Yahoo News(Axios), 하원 AI 청문회 예고 (2026.12.29): https://www.yahoo.com/news/politics/articles/amodei-altman-musk-zuckerberg-testify-155708141.html
 
 ## 업데이트 기록
 
@@ -124,4 +126,4 @@
 - 2026-12-28: 미국 TRACE 법안, 6개국 AI 여론 조사 추가
 - 2026-12-29: 미국 칩 수출통제법 서명 거부, 중국 AI 법 초안 1차 심의 추가
 - 2026-12-30: AI 비서 개인정보 안내서, 휴머노이드 안전가이드, 고영향 AI 검·인증 안내서 추가
-- 2026-12-31: 칩 수출통제법 발효 내용, 버몬트주 판결, AI 연구자 선서 진술 추가
+- 2026-12-31: 칩 수출통제법 발효 내용, 버몬트주 판결, AI 연구자 선서 진술 추가 / 오후: 미국 하원 AI 청문회 일정 추가

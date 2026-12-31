@@ -33,6 +33,7 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - 하버드 지트닉 연구실 'Open AI Scientists' 학술 이니셔티브 (2026.3.21)
 - 영국 ARIA: "AI 과학자가 정말 지식을 발견할 수 있나"라는 질문을 공개 논의 (2026.6.5)
 - 과기정통부 '과학 AI-Lab' (2026.12.23): 가설 설정부터 논문 초안까지 돕는 연구용 AI 플랫폼. 2027년 상반기 정식 서비스 목표
+- 과기정통부 'K-문샷 AI 과학자' 이행안 (2026.12.30): 2029년 협업 → 2032년 사람 감독 아래 AI 주도 → 2035년 자율 연구 목표. 2027년 759억 원 투입
 
 ## 4. 앞으로의 쟁점
 
@@ -62,6 +63,7 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - 데일리안, 과기정통부, 연구용 AI 플랫폼 '과학 AI-Lab' 핵심 기능 구현 — 2027년 상반기 정식 서비스 목표 (2026.12.23): https://www.dailian.co.kr/news/view/1731140/%EA%B3%BC%EA%B8%B0%EC%A0%95%ED%86%B5%EB%B6%80-%E2%80%98%EA%B3%BC%ED%95%99-AI-Lab%E2%80%99-%ED%95%B5%EC%8B%AC-2026
 - MLQ.ai, Anthropic과 수학자, Claude로 쓴 양자위상수학 증명 자료집 공개 — 약 7,700만 줄 (2026.12.23): https://mlq.ai/news/claude-agents-write-77-million-lines-of-lean-to-formalize-quantum-topology/
 - MLQ.ai, 익명 랭글랜즈 증명 주장 (2026.12.29): https://mlq.ai/news/anonymous-lean-upload-claims-langlands-proof-as-mit-checks-pass-5-of-8/
+- 서울경제 영문판, K-문샷 AI 과학자 이행안 (2026.12.30): https://en.sedaily.com/business/2026/12/30/korea-targets-fully-autonomous-ai-scientist-by-2035
 
 ## 업데이트 기록
 
@@ -70,3 +72,4 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - 2026-12-23: OpenAI BSD 추측 증명 주장 추가 / 오후: Anthropic 연구 자동화 수치, OpenAI 안전성 입증 문서, Mistral Discovery, 과학 AI-Lab 추가
 - 2026-12-25: 양자위상수학 증명 자료집 추가
 - 2026-12-30: 익명 랭글랜즈 증명 주장 추가
+- 2027-01-01: K-문샷 AI 과학자 이행안 추가

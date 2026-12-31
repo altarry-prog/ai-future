@@ -3,14 +3,16 @@
 앞으로 나올 AI 기술, 기관 전망, 규제 일정, AI 과학 연구를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-future/
-- **마지막 갱신**: 2026-12-31
+- **마지막 갱신**: 2027-01-01
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-31** [규제·법] [뉴욕주 첨단 AI 안전법(RAISE Act), 2027년 1월 1일 시행 — 중대 사고는 72시간 안에 신고](https://techbullion.com/ai-today-colorado-new-york-california-ai-rules-31-december-2026/)
 - **2026-12-31** [전망] [[전망] 알자지라가 모은 2027년 AI 전망 — 빅테크 5곳 투자 약 1조 2,000억 달러, 기업 59%는 일자리 재편 계획](https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict)
+- **2026-12-30** [AI과학] [과기정통부, 2035년 연구 전 과정을 스스로 하는 'AI 과학자' 목표 — K-문샷 이행안 확정](https://en.sedaily.com/business/2026/12/30/korea-targets-fully-autonomous-ai-scientist-by-2035)
 - **2026-12-30** [전망] [[전망] TIME 기자들의 2027년 AI 예측 5가지 — 의회 조사, 주 정부 규제 가속, 자율무기 확산](https://time.com/article/2026/12/30/ai-predictions-2027/)
 - **2026-12-30** [규제·법] [미국 AI 칩 수출통제 강화법, 2027년 1월 1일 발효 예정 — 중국 등에 첨단 AI 칩 수출 허가 금지](https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/)
 - **2026-12-30** [전망] [[전망] Microsoft AI 대표 술레이만의 2027년 예측 15가지 — 학습 계산량은 2026년 초의 약 10배](https://www.chaincatcher.com/en/article/2316279)
@@ -18,8 +20,6 @@
 - **2026-12-30** [로드맵] [정부, 2027년 최고 수준 AI 개발에 4조 6,450억 원 투입 — 민관 합작회사 세우고 GPU 3만 3,000장 배분](https://www.dailian.co.kr/news/view/1733732/%EC%A0%95%EB%B6%80-%EC%84%B8%EA%B3%84-%EC%B5%9C%EA%B3%A0-AI-%EA%B0%9C%EB%B0%9C-46%EC%A1%B0%EC%9B%90-2026)
 - **2026-12-29** [규제·법] [미국 하원, 2027년 2월 9일 AI 청문회 예고 — 올트먼·아모데이·피차이·머스크·저커버그 증언 예정](https://www.yahoo.com/news/politics/articles/amodei-altman-musk-zuckerberg-testify-155708141.html)
 - **2026-12-29** [규제·법] [OpenAI·Anthropic 등 전·현직 연구자 7명, 안전 기준이 낮아졌다고 선서 진술 — 4개 주 소송에 제출](https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations)
-- **2026-12-29** [규제·법] [산업부·노동부, 휴머노이드 로봇 안전가이드 마련 — 안전조치를 하면 울타리 없이 함께 작업](https://www.sentv.co.kr/article/view/sentv202612290011)
-- **2026-12-29** [AI과학] [익명 계정, AI로 쓴 것으로 보이는 '랭글랜즈 상호성' 증명 코드 1,816만 줄 공개 — 수학계 검증 전](https://mlq.ai/news/anonymous-lean-upload-claims-langlands-proof-as-mit-checks-pass-5-of-8/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

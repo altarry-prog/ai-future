@@ -47,6 +47,7 @@
 | Anthropic | 프런티어 속도 조절: 안전 연구 속도에 맞춰 능력 향상을 의도적으로 늦추겠다는 입장(Opus 5.5 발표 시) |
 | Anthropic (2026.12.18) | 다음 Opus부터 LLM 사전학습 연구 지원 차단(Opus 5.6에 적용), 다음 대형 사전학습 최소 6주 연기 |
 | Anthropic (2026.12.22) | 새 모델을 14일간 능력 연구에 쓰지 않는 '속도 제한' 시험. Model 8의 능력 연구 사용 비율 0.3%(Model 7은 12%) |
+| Anthropic (2026.12.30) | 2027년 최우선 과제는 보안. 새 모델 개발이 늦어져도 감수. 7월 1일까지 보호 조치 60% 이상을 거의 완전히 갖추는 목표 |
 | Google | Genie 4를 Gemini API·AI Studio와 Project Genie로 확대 예정. 로봇 훈련과 결합 |
 | OpenAI | 영상 생성(Sora) 철수 후 대체 계획 미공개. 음성·영상 직접 이해 강화 |
 | 오픈 모델 진영 | 1~3조 매개변수급 공개 모델 경쟁 지속 |
@@ -113,6 +114,7 @@
 - 인공지능신문, NIA 2027년 12대 트렌드 (2026.12.31): https://www.aitimes.kr/news/articleView.html?idxno=43501
 - 파이낸셜뉴스, 배경훈 부총리 신년사 (2027.1.1): https://www.fnnews.com/news/202612311613220973
 - Trending Topics, 2027년 AI 예측 모음 (2026.12.31): https://www.trendingtopics.eu/ai-predictions-2027-trends/
+- The Next Web, Anthropic 2027년 보안 우선 방침 (2026.12.31): https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027
 
 ## 업데이트 기록
 
@@ -125,4 +127,4 @@
 - 2026-12-29: 청와대·중국·인도 2027년 계획, TIME 예측 채점 추가 / 오후: 보안 특화 AI 일정, 힌튼 경고, 기업 임원 예측 추가
 - 2026-12-30: 일리노이대 2027년 예측 10가지 추가 / 오후: 정부 최고 수준 AI 개발 계획, 술레이만 예측 추가
 - 2026-12-31: TIME 2027년 예측 추가 / 오후: 알자지라 2027년 전망 모음 추가
-- 2027-01-01: NIA 12대 트렌드, 과기정통부 신년사 추가 / 오후: Forrester 등 2027년 예측 모음 추가
+- 2027-01-01: NIA 12대 트렌드, 과기정통부 신년사 추가 / 오후: Forrester 등 2027년 예측 모음 추가 / 저녁: Anthropic 보안 우선 방침 추가

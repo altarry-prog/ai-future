@@ -28,6 +28,7 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - Anthropic·데이비드 조던 (2026.12.23): Claude로 양자위상수학 주요 정리 385개를 Lean으로 형식화, 약 7,700만 줄. **수학자의 심사를 거치지 않은 상태**
 - 익명 깃허브 계정 (2026.12.29): 랭글랜즈 상호성 등을 증명했다는 Lean 코드 1,816만 줄 공개. MIT 점검 8개 항목 중 5개 통과. **정의가 맞는지 수학자의 확인이 남았고, 논문과 작성자 정보가 없음**
 - OpenAI 수학 에이전트 (2026.12.31 보도): '텐서 기하'라는 새 방법으로 리만 가설을 증명했다고 주장. **일부만 Lean으로 점검됐고 동료 심사 전**
+- Moonshot AI (2026.12.30): 'Kimi 생명과학 플러그인' 초기판 공개. 전문 기능 약 20개와 PubMed·ChEMBL 등 데이터베이스 10여 곳 연결. 틀린 결론을 낼 수 있다고 회사가 안내
 
 ## 3. 개방형 움직임
 
@@ -66,6 +67,7 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - MLQ.ai, 익명 랭글랜즈 증명 주장 (2026.12.29): https://mlq.ai/news/anonymous-lean-upload-claims-langlands-proof-as-mit-checks-pass-5-of-8/
 - 서울경제 영문판, K-문샷 AI 과학자 이행안 (2026.12.30): https://en.sedaily.com/business/2026/12/30/korea-targets-fully-autonomous-ai-scientist-by-2035
 - TechCrunch, AI가 만든 낯선 수학 (2026.12.31): https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange
+- N Globe, Kimi 생명과학 플러그인 (2026.12.31): https://nglobenews.com/en/article/china-moonshot-kimi-life-science-plugin-20-skills-biomedical-databases-2026-12-30
 
 ## 업데이트 기록
 
@@ -74,4 +76,4 @@ OpenAI가 제시한 AGI 5단계 중 4단계 '혁신가(Innovators)'에 가장 �
 - 2026-12-23: OpenAI BSD 추측 증명 주장 추가 / 오후: Anthropic 연구 자동화 수치, OpenAI 안전성 입증 문서, Mistral Discovery, 과학 AI-Lab 추가
 - 2026-12-25: 양자위상수학 증명 자료집 추가
 - 2026-12-30: 익명 랭글랜즈 증명 주장 추가
-- 2027-01-01: K-문샷 AI 과학자 이행안 추가 / 오전: OpenAI 수학 에이전트 보도 추가
+- 2027-01-01: K-문샷 AI 과학자 이행안 추가 / 오전: OpenAI 수학 에이전트 보도 추가 / 저녁: Kimi 생명과학 플러그인 추가

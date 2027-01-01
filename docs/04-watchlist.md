@@ -28,6 +28,7 @@
 | 일본 고성능 AI 안전 의무 | 실무단 초안, 의견 수렴 2027.1.17까지([Tokyo Brief](https://tokyobrief.com/articles/japan-ai-working-group-binding-safety-duties-public-comment), 2026.12.21 보도 기준) | 일본 내각부 |
 | 엔비디아의 허깅페이스 인수 | EU가 심사 예정, 정식 신고 대기 | EU 집행위원회 |
 | 양자내성 암호 전환 | 주요 기업이 2027년 중반~말 목표로 앞당김([The Next Web](https://thenextweb.com/news/encryption-deadline-six-months-ai-security-leaders-axios), 2026.12.23 보도 기준) | NIST, 각 기업 보안 공지 |
+| P-256 등 취약 암호 교체 | NSA가 교체 권고(2026.12.30). 실제 공격 사례는 확인되지 않음([로이터](https://www.thestar.com.my/tech/tech-news/2026/12/31/after-weeks-of-speculation-nsa-identifies-vulnerable-cryptographic-algorithms), 2026.12.31 보도 기준) | NSA, 국내 암호 담당 기관 |
 | OpenAI의 BSD 추측 증명 주장 | 전문가 검증 전(2026.12.20 보도 기준) | 클레이 수학연구소, 학술지 |
 | 익명 랭글랜즈 증명 주장 | Lean 코드 1,816만 줄, 자동 점검 8개 중 5개 통과(2026.12.29 기준), 정의 검토 전 | 서덜랜드(MIT) 점검 페이지, 학술지 |
 | EU 고위험 AI 의무 | 2027.12.2 적용 | EU AI Office |
@@ -64,3 +65,4 @@
 - 2026-12-28: 미국 TRACE 법안 추가
 - 2026-12-29: 미국 칩 수출통제 법안 상황 갱신, 중국 AI 법 추가
 - 2026-12-30: 익명 랭글랜즈 증명 주장 추가
+- 2027-01-01: P-256 등 취약 암호 교체 추가

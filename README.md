@@ -11,6 +11,8 @@
 
 <!-- LATEST:START -->
 - **2027-01-01** [로드맵] [배경훈 부총리 신년사 — 2027년 최고 수준 AI 개발 착수, AI중심대학 18곳에서 67곳으로](https://www.fnnews.com/news/202612311613220973)
+- **2026-12-31** [전망] [[전망] 2027년 AI 예측 10가지 모음 — 기술 지출 5달러 중 1달러는 AI, 최고정보책임자 절반 이상은 성과 목표 미달](https://www.trendingtopics.eu/ai-predictions-2027-trends/)
+- **2026-12-31** [규제·법] [중국, 첫 종합 AI 법 초안 전문 공개하고 의견 수렴 시작 — AI 에이전트 권한 안내 의무 포함](https://www.stdaily.com/web/gdxw/2027-01/01/content_639523.html)
 - **2026-12-31** [AI과학] [AI가 낯선 수학을 만들기 시작했다는 평가 — OpenAI 에이전트의 리만 가설 증명 주장은 동료 심사 전](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange)
 - **2026-12-31** [전망] [[전망] NIA, 2027년 12대 AI·디지털 트렌드 발표 — AI 에이전트가 절반을 관통](https://www.aitimes.kr/news/articleView.html?idxno=43501)
 - **2026-12-31** [규제·법] [뉴욕주 첨단 AI 안전법(RAISE Act), 2027년 1월 1일 시행 — 중대 사고는 72시간 안에 신고](https://techbullion.com/ai-today-colorado-new-york-california-ai-rules-31-december-2026/)
@@ -18,8 +20,6 @@
 - **2026-12-30** [차세대기술] [미국 NSA, AI 발견으로 약해진 암호 방식 공개 — 웹에 널리 쓰이는 P-256도 교체 권고](https://www.thestar.com.my/tech/tech-news/2026/12/31/after-weeks-of-speculation-nsa-identifies-vulnerable-cryptographic-algorithms)
 - **2026-12-30** [AI과학] [과기정통부, 2035년 연구 전 과정을 스스로 하는 'AI 과학자' 목표 — K-문샷 이행안 확정](https://en.sedaily.com/business/2026/12/30/korea-targets-fully-autonomous-ai-scientist-by-2035)
 - **2026-12-30** [전망] [[전망] TIME 기자들의 2027년 AI 예측 5가지 — 의회 조사, 주 정부 규제 가속, 자율무기 확산](https://time.com/article/2026/12/30/ai-predictions-2027/)
-- **2026-12-30** [규제·법] [미국 AI 칩 수출통제 강화법, 2027년 1월 1일 발효 예정 — 중국 등에 첨단 AI 칩 수출 허가 금지](https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/)
-- **2026-12-30** [전망] [[전망] Microsoft AI 대표 술레이만의 2027년 예측 15가지 — 학습 계산량은 2026년 초의 약 10배](https://www.chaincatcher.com/en/article/2316279)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

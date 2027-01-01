@@ -3,13 +3,14 @@
 앞으로 나올 AI 기술, 기관 전망, 규제 일정, AI 과학 연구를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-future/
-- **마지막 갱신**: 2027-01-01
+- **마지막 갱신**: 2027-01-02
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2027-01-01** [전망] [[전망] 경제학자 193명 중 55% "AI로 인한 고용 순변화는 거의 없을 것" — 유로뉴스 2027년 AI 전망](https://www.euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027)
 - **2027-01-01** [로드맵] [배경훈 부총리 신년사 — 2027년 최고 수준 AI 개발 착수, AI중심대학 18곳에서 67곳으로](https://www.fnnews.com/news/202612311613220973)
 - **2026-12-31** [규제·법] [미국 AI 기업 8곳, 백악관 자율 협약의 외부 안전 감사인 기한 지켜 — 결과 공개 의무는 없어](https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact)
 - **2026-12-31** [전망] [[전망] 2027년 AI 예측 10가지 모음 — 기술 지출 5달러 중 1달러는 AI, 최고정보책임자 절반 이상은 성과 목표 미달](https://www.trendingtopics.eu/ai-predictions-2027-trends/)
@@ -19,7 +20,6 @@
 - **2026-12-31** [규제·법] [뉴욕주 첨단 AI 안전법(RAISE Act), 2027년 1월 1일 시행 — 중대 사고는 72시간 안에 신고](https://techbullion.com/ai-today-colorado-new-york-california-ai-rules-31-december-2026/)
 - **2026-12-31** [전망] [[전망] 알자지라가 모은 2027년 AI 전망 — 빅테크 5곳 투자 약 1조 2,000억 달러, 기업 59%는 일자리 재편 계획](https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict)
 - **2026-12-30** [AI과학] [Moonshot AI, 생명과학 연구용 'Kimi 생명과학 플러그인' 공개 — 전문 기능 약 20개와 데이터베이스 10여 곳 연결](https://nglobenews.com/en/article/china-moonshot-kimi-life-science-plugin-20-skills-biomedical-databases-2026-12-30)
-- **2026-12-30** [로드맵] [Anthropic 아모데이 대표 "2027년 최우선은 보안" — 새 모델 개발이 늦어져도 감수](https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

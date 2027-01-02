@@ -75,6 +75,7 @@
 - [전망] Trending Topics 모음 (2026.12.31): Forrester는 2027년 기업 기술 지출의 5분의 1이 AI에 쓰이고 최고정보책임자 절반 이상이 성과 목표에 못 미칠 것으로, 골드만삭스는 2027년 휴머노이드 약 15만 대를 예상
 - [전망] Jones Walker(2026.12.31): 2027년에는 AI 관리 규정보다 실제로 작동한다는 증거가 쟁점이 될 것으로 봤습니다.
 - [전망] National Law Review 기고(2026.12.31): 2027년 연방 첨단 AI법 통과 가능성 15%, 포괄적 연방 개인정보법 5%. 글쓴이 개인의 추정입니다.
+- [전망] 윌리엄 매캐스킬(2027.1.1): AI 회사가 연구를 거의 모두 AI에 맡길 가능성 60%, 미국이 최고 모델 이용을 석 달 넘게 제한할 가능성 50%. 글쓴이 개인의 추정입니다.
 
 ## 4. 주목할 기술 흐름 (종합)
 
@@ -121,6 +122,7 @@
 - 유로뉴스, 2027년 AI 전망 (2027.1.1): https://www.euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027
 - Jones Walker, 2027년 AI 거버넌스 전망 (2026.12.31): https://www.joneswalker.com/en/insights/blogs/ai-law-blog/how-2027-will-test-ai-governance.html?id=102ofox
 - National Law Review(NewsBreak), 2027년 미국 법 전망 (2026.12.31): https://www.newsbreak.com/the-national-law-review-329296004/5101501907319-fifty-referees-one-game-data-privacy-and-artificial-intelligence-law-in-the-united-states-and-projections-for-2027
+- Forethought, 2027년 예측 25가지 (2027.1.1): https://newsletter.forethought.org/p/25-predictions-for-2027
 
 ## 업데이트 기록
 
@@ -134,4 +136,4 @@
 - 2026-12-30: 일리노이대 2027년 예측 10가지 추가 / 오후: 정부 최고 수준 AI 개발 계획, 술레이만 예측 추가
 - 2026-12-31: TIME 2027년 예측 추가 / 오후: 알자지라 2027년 전망 모음 추가
 - 2027-01-01: NIA 12대 트렌드, 과기정통부 신년사 추가 / 오후: Forrester 등 2027년 예측 모음 추가 / 저녁: Anthropic 보안 우선 방침 추가
-- 2027-01-02: 유로뉴스 2027년 전망 추가 / 오전: Jones Walker, National Law Review 전망 추가
+- 2027-01-02: 유로뉴스 2027년 전망 추가 / 오전: Jones Walker, National Law Review 전망 추가 / 오후: 매캐스킬 2027년 예측 추가

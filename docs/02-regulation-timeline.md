@@ -60,6 +60,7 @@
 - 2027.2.9(예정): 하원 에너지·상업위원회 AI 청문회. OpenAI·Anthropic·Google·Meta 대표와 일론 머스크 증언 예정(2026.12.29 발표)
 - 2026.12.31: 백악관 자율 협약(2026.9)에 따른 외부 안전 감사인 선임 기한. 국가정보국장은 서명 기업 8곳이 지켰다고 밝혔습니다. 법적 구속력과 결과 공개 의무는 없습니다.
 - 2027.1.1: 뉴욕주 생성형 AI 학습 데이터 공개법(A6578-B)의 첫 공개 기한. 2022년 이후 나온 모델의 개발사가 12개 항목을 누리집에 밝혀야 하며, 벌칙과 집행 기관은 법에 적혀 있지 않습니다(CASRAI 2026.12.31 보도)
+- 2027.1.1: 차기 하원의장 하킴 제프리스가 파이낸셜타임스 인터뷰에서 첨단 AI 개발을 늦추고 잠시 멈추자고 요구. 법안이 아니라 의견이며, 민주당은 2026년 12월에 10개 항목의 AI 규제 계획을 냈습니다.
 
 ## 그 밖의 나라
 
@@ -127,6 +128,7 @@
 - The Defiant, 백악관 협약 외부 안전 감사 (2027.1.1): https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact
 - AI StockWire, 2027.1.1 시행 주별 AI 법 (2026.12.26): https://aistockwire.com/blog/which-ai-laws-start-january-1-2027-california-colorado-new-york-illinois
 - CASRAI, 뉴욕주 학습 데이터 공개법과 대학 연구실 (2026.12.31): https://casrai.org/news/new-york-ai-training-data-law-university-labs-model-cards-blank-2027
+- 블룸버그(스포크스먼리뷰), 제프리스의 AI 개발 중단 요구 (2027.1.1): https://www.spokesman.com/stories/2027/jan/01/top-democrat-jeffries-calls-for-ai-development-pau/
 
 ## 업데이트 기록
 
@@ -142,4 +144,4 @@
 - 2026-12-30: AI 비서 개인정보 안내서, 휴머노이드 안전가이드, 고영향 AI 검·인증 안내서 추가
 - 2026-12-31: 칩 수출통제법 발효 내용, 버몬트주 판결, AI 연구자 선서 진술 추가 / 오후: 미국 하원 AI 청문회 일정 추가
 - 2027-01-01: 뉴욕주 RAISE Act, 캘리포니아·콜로라도 자동 결정 규칙 추가 / 오후: 중국 AI 법 초안 의견 수렴, 뉴욕주 등록 현황 추가 / 저녁: 백악관 협약 외부 안전 감사 추가
-- 2027-01-02: 일리노이주 SB 315 추가 / 오전: 뉴욕주 학습 데이터 공개법 기한 추가
+- 2027-01-02: 일리노이주 SB 315 추가 / 오전: 뉴욕주 학습 데이터 공개법 기한 추가 / 오후: 제프리스 AI 개발 중단 요구 추가

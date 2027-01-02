@@ -10,6 +10,8 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2027-01-01** [전망] [[전망] 켄 황의 2027년 AI 예측 27가지 — 'AI가 정한 가격' 규칙과 직원당 에이전트 수 공시 등장](https://kenhuangus.substack.com/p/27-predictions-for-2027)
+- **2027-01-01** [규제·법] [미국 13개 주에서 AI 관련 법 44건이 2027년 1월 1일 시행 — 캘리포니아가 24건으로 가장 많아](https://www.ailawsbystate.com/new-ai-laws/2027)
 - **2027-01-01** [전망] [[전망] 철학자 윌리엄 매캐스킬의 2027년 예측 25가지 — "AI 회사가 연구를 거의 모두 AI에 맡긴다" 60%](https://newsletter.forethought.org/p/25-predictions-for-2027)
 - **2027-01-01** [규제·법] [미국 차기 하원의장 제프리스 "첨단 AI 개발 늦추고 잠시 멈춰야"](https://www.spokesman.com/stories/2027/jan/01/top-democrat-jeffries-calls-for-ai-development-pau/)
 - **2027-01-01** [전망] [[전망] 경제학자 193명 중 55% "AI로 인한 고용 순변화는 거의 없을 것" — 유로뉴스 2027년 AI 전망](https://www.euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027)
@@ -18,8 +20,6 @@
 - **2026-12-31** [전망] [[전망] 미국 연방 첨단 AI법이 2027년에 통과될 가능성 15% — 법률 매체 기고, 주 정부 AI법은 2026년 47건 제정](https://www.newsbreak.com/the-national-law-review-329296004/5101501907319-fifty-referees-one-game-data-privacy-and-artificial-intelligence-law-in-the-united-states-and-projections-for-2027)
 - **2026-12-31** [전망] [[전망] 미국 로펌 Jones Walker의 2027년 AI 거버넌스 전망 7가지 — 규정보다 '작동한다는 증거'가 쟁점](https://www.joneswalker.com/en/insights/blogs/ai-law-blog/how-2027-will-test-ai-governance.html?id=102ofox)
 - **2026-12-31** [규제·법] [뉴욕주 AI 학습 데이터 공개법, 2027년 1월 1일이 첫 공개 기한 — 대학 연구실 모델 설명서 89개 중 34개는 해당 칸 비어](https://casrai.org/news/new-york-ai-training-data-law-university-labs-model-cards-blank-2027)
-- **2026-12-31** [규제·법] [미국 AI 기업 8곳, 백악관 자율 협약의 외부 안전 감사인 기한 지켜 — 결과 공개 의무는 없어](https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact)
-- **2026-12-31** [전망] [[전망] 2027년 AI 예측 10가지 모음 — 기술 지출 5달러 중 1달러는 AI, 최고정보책임자 절반 이상은 성과 목표 미달](https://www.trendingtopics.eu/ai-predictions-2027-trends/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
